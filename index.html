@@ -1,0 +1,2604 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>កម្មវិធីគ្រប់គ្រងទិន្នន័យកម្រងសំណាប ឆ្នាំសិក្សា ២០២៦ - ២០២៧</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Moul & Kantumruy Pro -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Moul&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Font Families */
+        .font-moul {
+            font-family: 'Moul', serif;
+        }
+        .font-kantumruy {
+            font-family: 'Kantumruy Pro', sans-serif;
+        }
+
+        body {
+            font-family: 'Kantumruy Pro', sans-serif;
+            background-color: #f3f4f6;
+            margin: 0;
+            padding: 0;
+            user-select: none;
+        }
+
+        /* 3D Glossy & Metallic Button Styles matching the original Excel Dashboard */
+        .btn-silver-pill {
+            background: linear-gradient(180deg, #ffffff 0%, #d1d5db 50%, #9ca3af 100%);
+            border: 2px solid #e5e7eb;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.35), inset 0 2px 3px rgba(255,255,255,0.9);
+            color: #1d4ed8;
+            transition: all 0.2s ease;
+        }
+        .btn-silver-pill:hover {
+            filter: brightness(1.05);
+            transform: translateY(-2px);
+        }
+        .btn-silver-pill:active {
+            transform: translateY(1px);
+        }
+
+        .btn-yellow-pill {
+            background: linear-gradient(180deg, #fef08a 0%, #facc15 50%, #ca8a04 100%);
+            border: 2px solid #fef9c3;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.35), inset 0 2px 3px rgba(255,255,255,0.8);
+            color: #1e3a8a;
+            transition: all 0.2s ease;
+        }
+        .btn-yellow-pill:hover {
+            filter: brightness(1.06);
+            transform: translateY(-2px);
+        }
+
+        .btn-blue-pill {
+            background: linear-gradient(180deg, #38bdf8 0%, #0284c7 55%, #0369a1 100%);
+            border: 2px solid #7dd3fc;
+            box-shadow: 0 5px 8px rgba(0,0,0,0.45), inset 0 2px 4px rgba(255,255,255,0.6);
+            color: #ffffff;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.6);
+            transition: all 0.2s ease;
+        }
+        .btn-blue-pill:hover {
+            filter: brightness(1.1);
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        .btn-orange-bevel {
+            background: linear-gradient(180deg, #fb923c 0%, #ea580c 50%, #c2410c 100%);
+            border: 3px outset #fdba74;
+            box-shadow: 0 5px 8px rgba(0,0,0,0.45);
+            color: #ffffff;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.6);
+            transition: all 0.2s ease;
+        }
+        .btn-orange-bevel:hover {
+            filter: brightness(1.1);
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        .btn-purple-bevel {
+            background: linear-gradient(180deg, #a855f7 0%, #7e22ce 50%, #581c87 100%);
+            border: 2px outset #d8b4fe;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.4);
+            color: #ffffff;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.6);
+            transition: all 0.2s ease;
+        }
+        .btn-purple-bevel:hover {
+            filter: brightness(1.1);
+            transform: translateY(-2px);
+        }
+
+        /* Sidebar Control Buttons */
+        .btn-ctrl-sky {
+            background: linear-gradient(180deg, #7dd3fc 0%, #0ea5e9 55%, #0284c7 100%);
+            border: 1px solid #bae6fd;
+            box-shadow: 0 3px 5px rgba(0,0,0,0.25);
+            color: white;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+        }
+        .btn-ctrl-red {
+            background: linear-gradient(180deg, #f87171 0%, #ef4444 50%, #dc2626 100%);
+            border: 1px solid #fecaca;
+            box-shadow: 0 3px 5px rgba(0,0,0,0.25);
+            color: white;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+        }
+        .btn-ctrl-gray {
+            background: linear-gradient(180deg, #ffffff 0%, #f3f4f6 60%, #e5e7eb 100%);
+            border: 1px solid #d1d5db;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+            transition: all 0.15s ease;
+        }
+        .btn-ctrl-gray:hover {
+            background: #f9fafb;
+            transform: translateY(-1px);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #94a3b8;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+
+        /* Seamless Continuous Marquee Animation (Right to Left) */
+        @keyframes continuousMarquee {
+            0% {
+                transform: translateX(0%);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+        .animate-marquee-continuous {
+            display: flex;
+            width: max-content;
+            animation: continuousMarquee 28s linear infinite;
+        }
+        .animate-marquee-continuous:hover {
+            animation-play-state: paused;
+        }
+
+        /* Print Media Styles */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printArea, #printArea * {
+                visibility: visible;
+            }
+            #printArea {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                background: white !important;
+                color: black !important;
+                padding: 15mm !important;
+                margin: 0 !important;
+                box-shadow: none !important;
+            }
+            .no-print, #globalCreditMarquee {
+                display: none !important;
+                visibility: hidden !important;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between bg-slate-200 p-2 sm:p-4 pb-12">
+
+    <!-- Main Container: Dashboard + Right Sidebar -->
+    <div id="appWrapper" class="w-full max-w-[1440px] mx-auto flex flex-col lg:flex-row gap-3 my-auto">
+        
+        <!-- MAIN DASHBOARD BOARD (Royal Blue #2b579a with Yellow #ffff00 Border) -->
+        <main class="flex-1 bg-[#2b579a] border-[6px] border-[#ffff00] rounded-xl shadow-2xl p-3 sm:p-5 flex flex-col justify-between relative overflow-hidden">
+            
+            <!-- Subtle Background Pattern -->
+            <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 20px 20px;"></div>
+
+            <!-- 1. HEADER SECTION -->
+            <header class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-4 items-center mb-5">
+                
+                <!-- Left Button: ព័ត៌មានប្រធានកម្រង -->
+                <div class="lg:col-span-3 flex flex-col items-center">
+                    <button onclick="openProfileModal('chair')" class="btn-silver-pill w-full max-w-[260px] py-3.5 px-4 rounded-full font-moul text-sm sm:text-base text-center cursor-pointer">
+                        ព័ត៌មានប្រធានកម្រង
+                    </button>
+                    <span id="dashChairNameBadge" class="mt-1.5 text-xs text-yellow-200 font-medium bg-blue-950/60 px-3 py-0.5 rounded-full border border-blue-400/30">
+                        លោក សុខ សំណាង
+                    </span>
+                </div>
+
+                <!-- Center Banner: White Box with MoEYS SVG Emblems & Moul Title -->
+                <div class="lg:col-span-6 bg-white border-2 border-gray-800 rounded-lg shadow-xl p-3 sm:p-4 flex items-center justify-between gap-2">
+                    <!-- Left MoEYS Emblem SVG -->
+                    <div id="headerLogoLeft" class="w-14 h-16 sm:w-20 sm:h-24 flex-shrink-0 flex items-center justify-center">
+                        <svg viewBox="0 0 120 140" class="w-full h-full drop-shadow">
+                            <!-- Wreath Outer -->
+                            <path d="M60 125 C25 115, 12 80, 22 40 C28 20, 42 12, 52 10" fill="none" stroke="#ea580c" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M60 125 C95 115, 108 80, 98 40 C92 20, 78 12, 68 10" fill="none" stroke="#ea580c" stroke-width="4" stroke-linecap="round"/>
+                            <!-- Wreath Leaves -->
+                            <circle cx="22" cy="75" r="4" fill="#facc15"/><circle cx="20" cy="55" r="4" fill="#facc15"/><circle cx="28" cy="35" r="4" fill="#facc15"/>
+                            <circle cx="98" cy="75" r="4" fill="#facc15"/><circle cx="100" cy="55" r="4" fill="#facc15"/><circle cx="92" cy="35" r="4" fill="#facc15"/>
+                            <!-- Blue Shield Inner -->
+                            <path d="M35 45 L85 45 L80 95 L60 112 L40 95 Z" fill="#1d4ed8" stroke="#facc15" stroke-width="2.5"/>
+                            <!-- Sun Rays -->
+                            <line x1="60" y1="50" x2="42" y2="85" stroke="#fde047" stroke-width="2"/>
+                            <line x1="60" y1="50" x2="78" y2="85" stroke="#fde047" stroke-width="2"/>
+                            <line x1="60" y1="50" x2="60" y2="95" stroke="#fde047" stroke-width="2"/>
+                            <!-- Torch / Pillar -->
+                            <rect x="55" y="55" width="10" height="42" rx="2" fill="#f59e0b" stroke="#78350f" stroke-width="1"/>
+                            <!-- Flame -->
+                            <path d="M60 15 C50 30, 52 45, 60 52 C68 45, 70 30, 60 15 Z" fill="#ef4444" stroke="#facc15" stroke-width="1.5"/>
+                            <!-- Bottom Ribbon -->
+                            <path d="M25 115 Q60 128 95 115 L90 126 Q60 138 30 126 Z" fill="#0284c7" stroke="#facc15" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+
+                    <!-- Center Khmer Moul Title -->
+                    <div class="text-center flex-1">
+                        <h1 class="font-moul text-[#0000ff] text-base sm:text-xl md:text-2xl leading-relaxed tracking-wide">
+                            កម្មវិធីគ្រប់គ្រងទិន្នន័យកម្រង
+                        </h1>
+                        <h2 class="font-moul text-[#0000ff] text-lg sm:text-2xl md:text-3xl my-1">
+                            សំណាប
+                        </h2>
+                        <p class="font-moul text-[#0000ff] text-sm sm:text-lg md:text-xl">
+                            ឆ្នាំសិក្សា ២០២៦ -២០២៧
+                        </p>
+                    </div>
+
+                    <!-- Right MoEYS Emblem SVG -->
+                    <div id="headerLogoRight" class="w-14 h-16 sm:w-20 sm:h-24 flex-shrink-0 flex items-center justify-center">
+                        <svg viewBox="0 0 120 140" class="w-full h-full drop-shadow">
+                            <path d="M60 125 C25 115, 12 80, 22 40 C28 20, 42 12, 52 10" fill="none" stroke="#ea580c" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M60 125 C95 115, 108 80, 98 40 C92 20, 78 12, 68 10" fill="none" stroke="#ea580c" stroke-width="4" stroke-linecap="round"/>
+                            <circle cx="22" cy="75" r="4" fill="#facc15"/><circle cx="20" cy="55" r="4" fill="#facc15"/><circle cx="28" cy="35" r="4" fill="#facc15"/>
+                            <circle cx="98" cy="75" r="4" fill="#facc15"/><circle cx="100" cy="55" r="4" fill="#facc15"/><circle cx="92" cy="35" r="4" fill="#facc15"/>
+                            <path d="M35 45 L85 45 L80 95 L60 112 L40 95 Z" fill="#1d4ed8" stroke="#facc15" stroke-width="2.5"/>
+                            <line x1="60" y1="50" x2="42" y2="85" stroke="#fde047" stroke-width="2"/>
+                            <line x1="60" y1="50" x2="78" y2="85" stroke="#fde047" stroke-width="2"/>
+                            <line x1="60" y1="50" x2="60" y2="95" stroke="#fde047" stroke-width="2"/>
+                            <rect x="55" y="55" width="10" height="42" rx="2" fill="#f59e0b" stroke="#78350f" stroke-width="1"/>
+                            <path d="M60 15 C50 30, 52 45, 60 52 C68 45, 70 30, 60 15 Z" fill="#ef4444" stroke="#facc15" stroke-width="1.5"/>
+                            <path d="M25 115 Q60 128 95 115 L90 126 Q60 138 30 126 Z" fill="#0284c7" stroke="#facc15" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Right Button: ព័ត៌មានអ្នកកត់ត្រា -->
+                <div class="lg:col-span-3 flex flex-col items-center">
+                    <button onclick="openProfileModal('secretary')" class="btn-yellow-pill w-full max-w-[260px] py-3.5 px-4 rounded-full font-moul text-sm sm:text-base text-center cursor-pointer">
+                        ព័ត៌មានអ្នកកត់ត្រា
+                    </button>
+                    <span id="dashSecNameBadge" class="mt-1.5 text-xs text-yellow-200 font-medium bg-blue-950/60 px-3 py-0.5 rounded-full border border-blue-400/30">
+                        អ្នកគ្រូ ចាន់ សុភា
+                    </span>
+                </div>
+            </header>
+
+            <!-- 2. MAIN WORKSPACE GRID (3 Columns: Left Monthly, Center Photo, Right Semester) -->
+            <section class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch my-auto">
+                
+                <!-- COLUMN 1 (LEFT - 5 cols): ការងារប្រចាំខែ -->
+                <div class="lg:col-span-5 flex flex-col">
+                    <!-- Yellow Header Bar -->
+                    <div class="bg-[#ffff00] text-black font-moul text-center py-1.5 px-3 text-sm sm:text-base rounded-t-md border-2 border-blue-900 shadow">
+                        ការងារប្រចាំខែ
+                    </div>
+                    <!-- Dark Red Panel (#b30000) -->
+                    <div class="bg-[#b30000] border-2 border-[#ffff00] rounded-b-md p-6 sm:p-8 flex-1 flex flex-col justify-center items-center gap-6 shadow-inner">
+                        <button onclick="openMinutesModal('monthly')" class="btn-blue-pill w-full max-w-[310px] py-4 px-5 rounded-full font-moul text-sm sm:text-base text-center cursor-pointer flex items-center justify-center gap-2">
+                            <span>កំណត់ហេតុប្រជុំប្រចាំខែ</span>
+                            <span id="badgeMonthlyMin" class="bg-white/25 text-white text-xs font-kantumruy px-2 py-0.5 rounded-full">0</span>
+                        </button>
+                        <button onclick="openAttendanceModal('monthly')" class="btn-blue-pill w-full max-w-[310px] py-4 px-5 rounded-full font-moul text-sm sm:text-base text-center cursor-pointer flex items-center justify-center gap-2">
+                            <span>បញ្ជីវត្តមានប្រចាំខែ</span>
+                        </button>
+                    </div>
+                    <!-- Bottom Purple Button: កំណត់ហេតុប្រជុំប្រចាំឆ្នាំ -->
+                    <div class="mt-3 flex justify-center">
+                        <button onclick="openMinutesModal('annual')" class="btn-purple-bevel w-full max-w-[310px] py-3 px-4 rounded-lg font-moul text-sm sm:text-base text-center cursor-pointer flex items-center justify-center gap-2">
+                            <span>កំណត់ហេតុប្រជុំប្រចាំឆ្នាំ</span>
+                            <span id="badgeAnnualMin" class="bg-white/25 text-white text-xs font-kantumruy px-2 py-0.5 rounded-full">0</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- COLUMN 2 (CENTER - 2 cols): រូបថតប្រធានកម្រង -->
+                <div class="lg:col-span-2 flex flex-col items-center justify-center py-2">
+                    <div class="relative group bg-white p-1.5 border-[5px] border-[#ffff00] rounded-md shadow-2xl w-44 sm:w-48 lg:w-full max-w-[200px] aspect-[3/4] flex flex-col items-center justify-center overflow-hidden">
+                        <img id="chairPhotoDisplay" src="" alt="រូបថតប្រធានកម្រង" class="w-full h-full object-cover rounded-sm">
+                        <!-- Hover Overlay to Upload Photo -->
+                        <label for="quickPhotoUpload" class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-white text-xs text-center p-2 cursor-pointer">
+                            <svg class="w-7 h-7 mb-1 text-yellow-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span>ផ្លាស់ប្តូររូបថតប្រធានកម្រង</span>
+                        </label>
+                        <input type="file" id="quickPhotoUpload" accept="image/*" class="hidden" onchange="handleQuickPhotoChange(event)">
+                    </div>
+                    <p class="text-white text-xs mt-2 text-center font-medium opacity-90">ប្រធានកម្រងសំណាប</p>
+                </div>
+
+                <!-- COLUMN 3 (RIGHT - 5 cols): ការងារក្នុងឆមាស -->
+                <div class="lg:col-span-5 flex flex-col">
+                    <!-- Yellow Header Bar -->
+                    <div class="bg-[#ffff00] text-black font-moul text-center py-1.5 px-3 text-sm sm:text-base rounded-t-md border-2 border-blue-900 shadow">
+                        ការងារប្រចាំឆមាស
+                    </div>
+                    <!-- Dark Red Panel (#b30000) -->
+                    <div class="bg-[#b30000] border-2 border-[#ffff00] rounded-b-md p-6 sm:p-8 flex-1 flex flex-col justify-center items-center gap-6 shadow-inner">
+                        <button onclick="openMinutesModal('semester')" class="btn-orange-bevel w-full max-w-[300px] py-4 px-5 rounded-md font-moul text-sm sm:text-base text-center cursor-pointer flex items-center justify-center gap-2">
+                            <span>កំណត់ហេតុប្រជុំប្រចាំឆមាស</span>
+                            <span id="badgeSemesterMin" class="bg-white/25 text-white text-xs font-kantumruy px-2 py-0.5 rounded-full">0</span>
+                        </button>
+                        <button onclick="openAttendanceModal('semester')" class="btn-orange-bevel w-full max-w-[300px] py-4 px-5 rounded-md font-moul text-sm sm:text-base text-center cursor-pointer flex items-center justify-center gap-2">
+                            <span>បញ្ជីវត្តមានប្រចាំឆមាស</span>
+                        </button>
+                    </div>
+                    <!-- Bottom Purple Button: បញ្ជីបូកសរុបវត្តមានប្រជុំប្រចាំឆមាស -->
+                    <div class="mt-3 flex justify-center">
+                        <button onclick="openAttendanceModal('semester_meeting')" class="btn-purple-bevel w-full max-w-[330px] py-3 px-4 rounded-lg font-moul text-xs sm:text-sm text-center cursor-pointer">
+                            បញ្ជីបូកសរុបវត្តមានប្រជុំប្រចាំឆមាស
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Footer Status Bar inside Dashboard -->
+            <footer class="relative z-10 mt-4 pt-2.5 border-t border-blue-400/30 flex flex-col sm:flex-row justify-between items-center text-xs text-blue-100 gap-2">
+                <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                    <span>សមាជិកកម្រងសរុប៖ <strong id="footerTotalMembers" class="text-yellow-300">0 នាក់</strong></span>
+                    <span>|</span>
+                    <span>កំណត់ហេតុសរុប៖ <strong id="footerTotalMinutes" class="text-yellow-300">0 ច្បាប់</strong></span>
+                </div>
+                <div id="footerKhmerCalendar" class="text-yellow-200 font-medium text-center bg-blue-950/60 px-3 py-1 rounded-full border border-yellow-400/40 shadow-sm">
+                    <!-- Dynamic Lunar & Solar Date -->
+                </div>
+                <div id="lastSavedStatus" class="text-blue-200 italic">ទិន្នន័យត្រូវបានរក្សាទុកដោយស្វ័យប្រវត្តិ</div>
+            </footer>
+        </main>
+
+        <!-- RIGHT CONTROL SIDEBAR (Matching Excel Right Panel) -->
+        <aside class="w-full lg:w-52 flex flex-row lg:flex-col flex-wrap gap-2.5 justify-between lg:justify-start bg-white/80 backdrop-blur p-2.5 rounded-xl border border-gray-300 shadow-lg">
+            
+            <button onclick="enterFullScreen()" class="btn-ctrl-sky flex-1 lg:flex-none py-3.5 px-3 rounded-lg font-semibold text-sm text-center cursor-pointer flex items-center justify-center gap-1.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg>
+                <span>Open FullScreen</span>
+            </button>
+
+            <button onclick="exitFullScreen()" class="btn-ctrl-red flex-1 lg:flex-none py-3.5 px-3 rounded-lg font-semibold text-sm text-center cursor-pointer flex items-center justify-center gap-1.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 9V4.5M9 9H4.5M9 9L3.75 3.75M9 15v4.5M9 15H4.5M9 15l-5.25 5.25M15 9h4.5M15 9V4.5M15 9l5.25-5.25M15 15h4.5M15 15v4.5m0-4.5l5.25 5.25"></path></svg>
+                <span>Exit FullScreen</span>
+            </button>
+
+            <div class="hidden lg:block border-t border-gray-300 my-1"></div>
+
+            <button onclick="manualSaveData()" class="btn-ctrl-gray flex-1 lg:flex-none py-3.5 px-3 rounded-lg font-bold text-blue-900 text-xs sm:text-sm text-center cursor-pointer">
+                រក្សាទុក / Save
+            </button>
+
+            <button onclick="exportBackupJSON()" class="btn-ctrl-gray flex-1 lg:flex-none py-3 px-3 rounded-lg font-semibold text-emerald-800 text-xs text-center cursor-pointer">
+                ទាញយកទិន្នន័យ (Backup)
+            </button>
+
+            <button onclick="handleExitApp()" class="btn-ctrl-gray flex-1 lg:flex-none py-3.5 px-3 rounded-lg font-bold text-red-600 text-xs sm:text-sm text-center cursor-pointer">
+                បិទ / Exit
+            </button>
+
+            <button onclick="confirmClearData()" class="btn-ctrl-gray flex-1 lg:flex-none py-4 px-3 rounded-lg font-moul text-red-600 text-xs text-center cursor-pointer leading-relaxed">
+                សម្អាតទិន្នន័យចាស់
+            </button>
+        </aside>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MODALS SECTION                                                        -->
+    <!-- ===================================================================== -->
+
+    <!-- 1. PROFILE MODAL (ប្រធានកម្រង & អ្នកកត់ត្រា & ត្រា/ហត្ថលេខា/Logo) -->
+    <div id="profileModal" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden items-center justify-center p-3 sm:p-5">
+        <div class="bg-white rounded-2xl shadow-2xl w-full max-w-2xl max-h-[92vh] flex flex-col overflow-hidden border-2 border-blue-800 animate-fade-in">
+            <div class="bg-[#2b579a] text-white px-5 py-4 flex justify-between items-center border-b-4 border-[#ffff00]">
+                <h3 id="profileModalTitle" class="font-moul text-base sm:text-lg">ព័ត៌មានប្រធានកម្រង</h3>
+                <button onclick="closeModal('profileModal')" class="text-white hover:text-yellow-300 text-2xl font-bold leading-none cursor-pointer">&times;</button>
+            </div>
+            <form id="profileForm" onsubmit="saveProfile(event)" class="p-5 space-y-4 overflow-y-auto">
+                <input type="hidden" id="profileRole">
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-blue-50 p-3 rounded-xl border border-blue-200">
+                    <!-- រូបថតផ្ទាល់ខ្លួន -->
+                    <div class="flex items-center gap-3">
+                        <img id="profilePreviewImg" src="" alt="Preview" class="w-16 h-20 object-cover rounded-lg border-2 border-blue-700 bg-white flex-shrink-0">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 mb-1">១. រូបថតផ្ទាល់ខ្លួន</label>
+                            <input type="file" id="profilePhotoInput" accept="image/*" onchange="previewUploadImg(event, 'profilePreviewImg', 300)" class="text-[11px] text-gray-600 file:py-1 file:px-2.5 file:rounded-full file:border-0 file:bg-blue-700 file:text-white cursor-pointer w-full">
+                        </div>
+                    </div>
+                    <!-- ហត្ថលេខា -->
+                    <div class="flex items-center gap-3">
+                        <img id="signaturePreviewImg" src="" alt="Signature" class="w-20 h-16 object-contain rounded-lg border border-dashed border-blue-500 bg-white p-1 flex-shrink-0">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 mb-1">២. រូបភាពហត្ថលេខា</label>
+                            <input type="file" id="signaturePhotoInput" accept="image/*" onchange="previewUploadImg(event, 'signaturePreviewImg', 250)" class="text-[11px] text-gray-600 file:py-1 file:px-2.5 file:rounded-full file:border-0 file:bg-emerald-600 file:text-white cursor-pointer w-full">
+                        </div>
+                    </div>
+                    <!-- ត្រាផ្លូវការ -->
+                    <div class="flex items-center gap-3">
+                        <img id="stampPreviewImg" src="" alt="Stamp" class="w-16 h-16 object-contain rounded-lg border border-dashed border-red-400 bg-white p-1 flex-shrink-0">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 mb-1">៣. រូបភាពត្រាកម្រង</label>
+                            <input type="file" id="stampPhotoInput" accept="image/*" onchange="previewUploadImg(event, 'stampPreviewImg', 250)" class="text-[11px] text-gray-600 file:py-1 file:px-2.5 file:rounded-full file:border-0 file:bg-red-600 file:text-white cursor-pointer w-full">
+                        </div>
+                    </div>
+                    <!-- Logo ក្រសួង -->
+                    <div class="flex items-center gap-3">
+                        <img id="logoPreviewImg" src="" alt="Logo" class="w-16 h-16 object-contain rounded-lg border border-dashed border-amber-500 bg-white p-1 flex-shrink-0">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 mb-1">៤. បញ្ចូល LOGO ក្រសួង</label>
+                            <input type="file" id="logoPhotoInput" accept="image/*" onchange="previewUploadImg(event, 'logoPreviewImg', 250)" class="text-[11px] text-gray-600 file:py-1 file:px-2.5 file:rounded-full file:border-0 file:bg-amber-600 file:text-white cursor-pointer w-full">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">គោត្តនាម និងនាម *</label>
+                        <input type="text" id="profName" required class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">ភេទ</label>
+                        <select id="profGender" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none text-sm">
+                            <option value="ប្រុស">ប្រុស</option>
+                            <option value="ស្រី">ស្រី</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">តួនាទី</label>
+                        <input type="text" id="profPosition" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">លេខទូរស័ព្ទ</label>
+                        <input type="text" id="profPhone" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none text-sm">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-gray-700 mb-1">អង្គភាព / សាលារៀន</label>
+                    <input type="text" id="profSchool" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none text-sm">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-amber-50/70 p-3 rounded-xl border border-amber-200">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">មន្ទីរអប់រំ យុវជន និងកីឡាខេត្ត/រាជធានី</label>
+                        <input type="text" id="profProvinceDept" placeholder="ឧ. មន្ទីរអប់រំ យុវជន និងកីឡាខេត្តតាកែវ" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none text-sm bg-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">ការិយាល័យអប់រំ / រដ្ឋបាលក្រុង-ស្រុក</label>
+                        <input type="text" id="profDistrictAdmin" placeholder="ឧ. ការិយាល័យអប់រំ យុវជន និងកីឡាស្រុកត្រាំកក់" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none text-sm bg-white">
+                    </div>
+                </div>
+
+                <div class="flex justify-end gap-2 pt-3 border-t">
+                    <button type="button" onclick="closeModal('profileModal')" class="px-4 py-2 rounded-lg bg-gray-200 hover:bg-gray-300 text-gray-800 text-sm font-medium cursor-pointer">បោះបង់</button>
+                    <button type="submit" class="px-5 py-2 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold cursor-pointer">រក្សាទុកព័ត៌មាន</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 2. MEETING MINUTES MODAL (កំណត់ហេតុប្រជុំប្រចាំខែ / ឆមាស / ឆ្នាំ) -->
+    <div id="minutesModal" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden items-center justify-center p-2 sm:p-4">
+        <div class="bg-white rounded-2xl shadow-2xl w-full max-w-6xl max-h-[94vh] flex flex-col overflow-hidden border-2 border-blue-900">
+            
+            <!-- Modal Header -->
+            <div class="bg-[#2b579a] text-white px-5 py-3.5 flex justify-between items-center border-b-4 border-[#ffff00]">
+                <div class="flex items-center gap-2">
+                    <h3 id="minutesModalTitle" class="font-moul text-base sm:text-lg">កំណត់ហេតុប្រជុំប្រចាំខែ</h3>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button onclick="resetMinuteForm()" class="bg-yellow-400 hover:bg-yellow-300 text-blue-950 font-semibold text-xs sm:text-sm px-3 py-1.5 rounded-lg cursor-pointer">
+                        + បង្កើតកំណត់ហេតុថ្មី
+                    </button>
+                    <button onclick="closeModal('minutesModal')" class="text-white hover:text-yellow-300 text-2xl font-bold leading-none px-2 cursor-pointer">&times;</button>
+                </div>
+            </div>
+
+            <!-- Modal Body: Split View (Left Saved List, Right Form) -->
+            <div class="flex-1 overflow-y-auto grid grid-cols-1 lg:grid-cols-12">
+                
+                <!-- Left List of Saved Minutes -->
+                <div class="lg:col-span-4 bg-slate-100 border-b lg:border-b-0 lg:border-r border-gray-300 p-4 flex flex-col">
+                    <h4 class="font-bold text-gray-800 text-sm mb-2 flex items-center justify-between">
+                        <span>ប្រវត្តិកំណត់ហេតុប្រជុំ</span>
+                        <span id="minutesListCount" class="bg-blue-700 text-white text-xs px-2 py-0.5 rounded-full">0</span>
+                    </h4>
+                    <!-- Search Input -->
+                    <div class="mb-3">
+                        <input type="text" id="minuteSearchInput" oninput="renderSavedMinutesList(document.getElementById('minuteCategory').value)" placeholder="🔍 ស្វែងរកតាមសម័យប្រជុំ ឬទីកន្លែង..." class="w-full px-3 py-1.5 border border-gray-300 rounded-lg text-xs bg-white focus:ring-2 focus:ring-blue-600 outline-none">
+                    </div>
+                    <div id="savedMinutesList" class="space-y-2.5 overflow-y-auto max-h-[300px] lg:max-h-[60vh] pr-1">
+                        <!-- Dynamic items rendered here -->
+                    </div>
+                </div>
+
+                <!-- Right Form Editor -->
+                <div class="lg:col-span-8 p-4 sm:p-6 bg-white">
+                    <form id="minuteForm" onsubmit="saveMinuteEntry(event)" class="space-y-4">
+                        <input type="hidden" id="minuteId">
+                        <input type="hidden" id="minuteCategory">
+
+                        <div class="bg-blue-50 border-l-4 border-blue-700 p-2.5 rounded text-xs text-blue-900 font-medium">
+                            បំពេញព័ត៌មានកំណត់ហេតុខាងក្រោម រួចចុច <strong>«រក្សាទុកកំណត់ហេតុ»</strong> ឬចុច <strong>«មើលគំរូ និងបោះពុម្ព (Print)»</strong> ដើម្បីទាញយកទម្រង់រដ្ឋបាលផ្លូវការ។
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label id="lblPeriod" class="block text-xs font-semibold text-gray-700 mb-1">សម័យប្រជុំ (ខែ/ឆមាស/ឆ្នាំ) *</label>
+                                <div id="minPeriodContainer">
+                                    <input type="text" id="minPeriod" placeholder="ឧ. ប្រចាំខែវិច្ឆិកា ឆ្នាំ២០២៦" required class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 outline-none">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">កាលបរិច្ឆេទសុរិយគតិ *</label>
+                                <input type="date" id="minDate" required onchange="onMinuteDateChange()" class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 outline-none">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">កាលបរិច្ឆេទចន្ទគតិ</label>
+                                <input type="text" id="minLunarDate" placeholder="ឧ. ថ្ងៃសុក្រ ៤រោច ខែកត្តិក ឆ្នាំមមី" class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">ម៉ោងចាប់ផ្តើម</label>
+                                <input type="text" id="minStartTime" placeholder="ឧ. ម៉ោង ០៨:០០ ព្រឹក" class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">ម៉ោងបញ្ចប់</label>
+                                <input type="text" id="minEndTime" placeholder="ឧ. ម៉ោង ១១:០០ ព្រឹក" class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 outline-none">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">ទីកន្លែងប្រជុំ *</label>
+                                <input type="text" id="minLocation" placeholder="ឧ. សាលាបឋមសិក្សាសំណាប" required class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">គណៈអធិបតី</label>
+                                <input type="text" id="minChair" class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">អ្នកកត់ត្រា</label>
+                                <input type="text" id="minSecretary" class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 outline-none">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 bg-gray-50 p-3 rounded-lg border">
+                            <div class="col-span-2 sm:col-span-4 flex flex-wrap items-center justify-between gap-2 border-b pb-1.5 mb-1">
+                                <span class="text-xs font-bold text-blue-900">សមាសភាពចូលរួម (ទាញយកស្វ័យប្រវត្តិពីបញ្ជីវត្តមាន)</span>
+                                <div class="flex items-center gap-1.5">
+                                    <button type="button" onclick="syncParticipantsFromAttendance(true)" class="text-[11px] bg-emerald-100 hover:bg-emerald-200 text-emerald-900 px-2.5 py-0.5 rounded font-semibold cursor-pointer">
+                                        🔄 ធ្វើបច្ចុប្បន្នភាពស្វ័យប្រវត្តិ
+                                    </button>
+                                    <button type="button" onclick="openAttendanceFromMinute()" class="text-[11px] bg-blue-100 hover:bg-blue-200 text-blue-800 px-2.5 py-0.5 rounded font-semibold cursor-pointer">
+                                        📋 បើកបញ្ជីវត្តមាន
+                                    </button>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">សមាសភាពចូលរួមសរុប (នាក់)</label>
+                                <input type="number" id="minTotalPart" min="0" value="0" class="w-full px-3 py-1.5 border border-gray-300 rounded-lg text-sm bg-white font-semibold text-blue-900">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">ស្រី (នាក់)</label>
+                                <input type="number" id="minFemalePart" min="0" value="0" class="w-full px-3 py-1.5 border border-gray-300 rounded-lg text-sm bg-white font-semibold text-pink-700">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">អវត្តមានឥតច្បាប់ (នាក់)</label>
+                                <input type="number" id="minAbsentPart" min="0" value="0" class="w-full px-3 py-1.5 border border-gray-300 rounded-lg text-sm bg-white font-semibold text-red-700">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">មានច្បាប់ (នាក់)</label>
+                                <input type="number" id="minPermissionPart" min="0" value="0" class="w-full px-3 py-1.5 border border-gray-300 rounded-lg text-sm bg-white font-semibold text-amber-700">
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                                <label class="block text-xs font-semibold text-gray-700">របៀបវារៈនៃអង្គប្រជុំ * <span class="text-[11px] font-normal text-indigo-700">(វាយបញ្ចូលរបៀបវារៈ ប្រព័ន្ធនឹងសរសេរកំណត់ហេតុពេញលេញដោយស្វ័យប្រវត្តិ)</span></label>
+                                <button type="button" id="btnAutoWriteMinutes" onclick="autoGenerateMinutesFromAgenda(true)" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white text-xs font-bold px-3 py-1 rounded-full shadow flex items-center gap-1.5 cursor-pointer transition transform hover:scale-105">
+                                    <span>✨ សរសេរខ្លឹមសារ និងសេចក្តីសម្រេចស្វ័យប្រវត្តិ (AI)</span>
+                                </button>
+                            </div>
+                            <textarea id="minAgenda" rows="3" required oninput="handleAgendaAutoDraft()" placeholder="១. ពិនិត្យវត្តមានសមាជិកកម្រង&#10;២. បូកសរុបលទ្ធផលការងារប្រចាំខែ&#10;៣. ទិសដៅអនុវត្តបន្ត..." class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 outline-none"></textarea>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-700 mb-1">ខ្លឹមសារពិភាក្សា * <span class="text-[11px] font-normal text-gray-500">(អាចកែសម្រួលបន្ថែមដោយដៃបាន)</span></label>
+                            <textarea id="minDiscussion" rows="4" required oninput="this.dataset.manualEdit='true'" placeholder="សរសេរខ្លឹមសារសង្ខេបនៃការពិភាក្សារបស់អង្គប្រជុំ..." class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 outline-none"></textarea>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-700 mb-1">សេចក្តីសម្រេចរបស់អង្គប្រជុំ * <span class="text-[11px] font-normal text-gray-500">(អាចកែសម្រួលបន្ថែមដោយដៃបាន)</span></label>
+                            <textarea id="minResolution" rows="3" required oninput="this.dataset.manualEdit='true'" placeholder="អង្គប្រជុំបានឯកភាពសម្រេចដូចខាងក្រោម..." class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 outline-none"></textarea>
+                        </div>
+
+                        <div class="flex items-center gap-2 bg-amber-50 p-2.5 rounded-lg border border-amber-200">
+                            <input type="checkbox" id="convertNumbersToWords" checked class="w-4 h-4 text-blue-600 rounded cursor-pointer">
+                            <label for="convertNumbersToWords" class="text-xs font-semibold text-amber-900 cursor-pointer">
+                                បំប្លែងចំនួន/លេខក្នុងខ្លឹមសារកំណត់ហេតុទៅជា «ពាក្យអានខ្មែរ» ដោយស្វ័យប្រវត្តិ (ឧ. ថ្ងៃទី៤ ➔ ថ្ងៃទីបួន, ឆ្នាំ២០២៦ ➔ ឆ្នាំពីរពាន់ម្ភៃប្រាំមួយ, ម៉ោង៨ ➔ ម៉ោងប្រាំបី)
+                            </label>
+                        </div>
+
+                        <div class="flex flex-wrap justify-between items-center gap-2 pt-3 border-t">
+                            <div class="flex flex-wrap gap-2">
+                                <button type="button" onclick="previewAndPrintMinute()" class="px-4 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold cursor-pointer flex items-center gap-1.5">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+                                    <span>បោះពុម្ព (Print)</span>
+                                </button>
+                                <button type="button" onclick="saveAsPDFDirect()" class="px-4 py-2.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs sm:text-sm font-semibold cursor-pointer flex items-center gap-1.5">
+                                    <span>📄 SAVE PDF</span>
+                                </button>
+                                <button type="button" onclick="exportMinuteToWord()" class="px-4 py-2.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs sm:text-sm font-semibold cursor-pointer flex items-center gap-1.5">
+                                    <span>📝 ទាញជា Word</span>
+                                </button>
+                            </div>
+                            <div class="flex gap-2">
+                                <button type="submit" class="px-6 py-2.5 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-xs sm:text-sm font-semibold cursor-pointer">
+                                    រក្សាទុកកំណត់ហេតុ
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. ATTENDANCE MODAL (បញ្ជីវត្តមានប្រចាំខែ / ឆមាស / ប្រជុំឆមាស) -->
+    <div id="attendanceModal" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden items-center justify-center p-2 sm:p-4">
+        <div class="bg-white rounded-2xl shadow-2xl w-full max-w-6xl max-h-[94vh] flex flex-col overflow-hidden border-2 border-blue-900">
+            
+            <!-- Modal Header -->
+            <div class="bg-[#2b579a] text-white px-5 py-3.5 flex justify-between items-center border-b-4 border-[#ffff00]">
+                <h3 id="attendanceModalTitle" class="font-moul text-base sm:text-lg">បញ្ជីវត្តមានប្រចាំខែ</h3>
+                <button onclick="closeModal('attendanceModal')" class="text-white hover:text-yellow-300 text-2xl font-bold leading-none px-2 cursor-pointer">&times;</button>
+            </div>
+
+            <!-- Controls & Add Member Bar -->
+            <div class="bg-slate-100 p-4 border-b border-gray-300 space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <label class="text-xs font-bold text-gray-700">កាលបរិច្ឆេទ / សម័យប្រជុំ៖</label>
+                        <input type="date" id="attDateSelector" onchange="renderAttendanceTable()" class="px-3 py-1.5 border border-gray-300 rounded-lg text-sm bg-white">
+                        <input type="text" id="attSessionTitle" placeholder="ចំណងជើងបញ្ជី (ឧ. ប្រចាំខែវិច្ឆិកា ២០២៦)" class="px-3 py-1.5 border border-gray-300 rounded-lg text-sm bg-white w-64">
+                    </div>
+                    <div class="flex gap-2">
+                        <button onclick="markAllPresent()" class="px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-xs font-semibold cursor-pointer">
+                            ✓ ធីកវត្តមានទាំងអស់
+                        </button>
+                        <button onclick="printAttendanceSheet()" class="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-xs font-semibold cursor-pointer flex items-center gap-1">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+                            <span>បោះពុម្ព / SAVE PDF</span>
+                        </button>
+                        <button onclick="exportAttendanceToWord()" class="px-3 py-1.5 bg-sky-600 hover:bg-sky-700 text-white rounded-lg text-xs font-semibold cursor-pointer flex items-center gap-1">
+                            <span>📝 ទាញជា Word</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Add / Edit Member Form -->
+                <form onsubmit="saveMemberForm(event)" class="grid grid-cols-1 sm:grid-cols-12 gap-2 bg-white p-3 rounded-xl border border-gray-200 items-end">
+                    <input type="hidden" id="editMemId">
+                    <div class="sm:col-span-4">
+                        <label class="block text-[11px] font-bold text-gray-600 mb-1">គោត្តនាម និងនាម *</label>
+                        <input type="text" id="newMemName" required placeholder="បញ្ចូលឈ្មោះគ្រូ/សមាជិក..." class="w-full px-2.5 py-1.5 border border-gray-300 rounded-lg text-xs focus:ring-2 focus:ring-blue-600 outline-none">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label class="block text-[11px] font-bold text-gray-600 mb-1">ភេទ</label>
+                        <select id="newMemGender" class="w-full px-2 py-1.5 border border-gray-300 rounded-lg text-xs bg-white">
+                            <option value="ប្រុស">ប្រុស</option>
+                            <option value="ស្រី">ស្រី</option>
+                        </select>
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label class="block text-[11px] font-bold text-gray-600 mb-1">តួនាទី</label>
+                        <select id="newMemRole" class="w-full px-2 py-1.5 border border-gray-300 rounded-lg text-xs bg-white">
+                            <option value="ប្រធានកម្រង">ប្រធានកម្រង</option>
+                            <option value="នាយក">នាយក</option>
+                            <option value="នាយិកា">នាយិកា</option>
+                            <option value="បង្រៀន" selected>បង្រៀន</option>
+                            <option value="បណ្ណារក្ស">បណ្ណារក្ស</option>
+                            <option value="សហគមន៍">សហគមន៍</option>
+                            <option value="ផ្សេងៗ">ផ្សេងៗ</option>
+                        </select>
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label class="block text-[11px] font-bold text-gray-600 mb-1">សាលារៀន</label>
+                        <select id="newMemSchool" class="w-full px-2 py-1.5 border border-gray-300 rounded-lg text-xs bg-white">
+                            <option value="សំណាប" selected>សំណាប</option>
+                            <option value="គុស">គុស</option>
+                            <option value="តាតៃ">តាតៃ</option>
+                            <option value="ធម្មមង្គល">ធម្មមង្គល</option>
+                        </select>
+                    </div>
+                    <div class="sm:col-span-2 flex gap-1">
+                        <button type="submit" id="memberSubmitBtn" class="flex-1 py-1.5 px-2 bg-blue-700 hover:bg-blue-800 text-white rounded-lg text-xs font-bold cursor-pointer">
+                            + បន្ថែម
+                        </button>
+                        <button type="button" id="memberCancelEditBtn" onclick="resetMemberForm()" class="hidden py-1.5 px-2 bg-gray-300 hover:bg-gray-400 text-gray-800 rounded-lg text-xs font-bold cursor-pointer">
+                            ✕
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Attendance Table Body -->
+            <div class="flex-1 overflow-y-auto p-4">
+                <div class="overflow-x-auto rounded-xl border border-gray-300">
+                    <table class="w-full border-collapse text-xs sm:text-sm">
+                        <thead class="bg-blue-900 text-white">
+                            <tr>
+                                <th class="border border-blue-800 p-2 w-12">ល.រ</th>
+                                <th class="border border-blue-800 p-2 text-left">គោត្តនាម និងនាម</th>
+                                <th class="border border-blue-800 p-2 w-16">ភេទ</th>
+                                <th class="border border-blue-800 p-2 text-left">តួនាទី</th>
+                        <th class="border border-blue-800 p-2 text-left">សាលារៀន</th>
+                        <th class="border border-blue-800 p-2 w-28">វត្តមាន (✓/ច/អ)</th>
+                        <th class="border border-blue-800 p-2 w-36">មូលហេតុអវត្តមាន</th>
+                        <th class="border border-blue-800 p-2 w-28">លេខទូរស័ព្ទ</th>
+                        <th class="border border-blue-800 p-2 w-28">ហត្ថលេខា</th>
+                        <th class="border border-blue-800 p-2 w-28">ផ្សេងៗ</th>
+                        <th class="border border-blue-800 p-2 w-16">សកម្មភាព</th>
+                    </tr>
+                </thead>
+                        <tbody id="attendanceTableBody" class="bg-white divide-y divide-gray-200">
+                            <!-- Rendered dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Attendance Summary Footer -->
+            <div class="bg-blue-50 px-5 py-3 border-t border-blue-200 flex flex-wrap justify-between items-center gap-3 text-xs sm:text-sm">
+                <div class="flex flex-wrap gap-3 font-semibold text-gray-800">
+                    <span class="bg-white px-2.5 py-1 rounded-lg border">សរុប៖ <strong id="sumTotal" class="text-blue-700">0</strong> (ស្រី <strong id="sumTotalF" class="text-pink-600">0</strong>)</span>
+                    <span class="bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200 text-emerald-900">វត្តមាន៖ <strong id="sumPresent">0</strong> (ស្រី <strong id="sumPresentF">0</strong>)</span>
+                    <span class="bg-amber-50 px-2.5 py-1 rounded-lg border border-amber-200 text-amber-900">មានច្បាប់៖ <strong id="sumPermission">0</strong> (ស្រី <strong id="sumPermissionF">0</strong>)</span>
+                    <span class="bg-red-50 px-2.5 py-1 rounded-lg border border-red-200 text-red-900">អវត្តមាន៖ <strong id="sumAbsent">0</strong> (ស្រី <strong id="sumAbsentF">0</strong>)</span>
+                </div>
+                <button onclick="saveAttendanceAndNotify()" class="px-5 py-2 bg-blue-700 hover:bg-blue-800 text-white rounded-lg font-bold text-xs sm:text-sm cursor-pointer">
+                    រក្សាទុកបញ្ជីវត្តមាន
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. PRINT PREVIEW MODAL -->
+    <div id="printPreviewModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[60] hidden items-center justify-center p-2 sm:p-4">
+        <div class="bg-white rounded-2xl shadow-2xl w-full max-w-4xl max-h-[95vh] flex flex-col overflow-hidden border-2 border-gray-800">
+            <div class="bg-gray-900 text-white px-5 py-3 flex justify-between items-center no-print">
+                <span class="font-bold text-sm">មើលគំរូលិខិតរដ្ឋបាលមុនបោះពុម្ព (Print Preview)</span>
+                <div class="flex items-center gap-2">
+                    <button onclick="window.print()" class="px-4 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-xs font-bold cursor-pointer">
+                        🖨️ បោះពុម្ព / Save PDF
+                    </button>
+                    <button onclick="closeModal('printPreviewModal')" class="text-gray-300 hover:text-white text-2xl font-bold leading-none px-2 cursor-pointer">&times;</button>
+                </div>
+            </div>
+            <div class="flex-1 overflow-y-auto p-4 sm:p-8 bg-gray-200">
+                <div id="printArea" class="bg-white mx-auto max-w-[210mm] min-h-[297mm] p-8 sm:p-12 shadow-lg text-black text-sm leading-relaxed">
+                    <!-- Rendered dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. DIGITAL SIGNATURE PAD MODAL -->
+    <div id="signaturePadModal" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-[65] hidden items-center justify-center p-3">
+        <div class="bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden border-2 border-blue-800">
+            <div class="bg-[#2b579a] text-white px-4 py-3 flex justify-between items-center">
+                <h4 class="font-bold text-sm">✍️ គូរហត្ថលេខាសមាជិក</h4>
+                <button onclick="closeModal('signaturePadModal')" class="text-white hover:text-yellow-300 text-xl font-bold cursor-pointer">&times;</button>
+            </div>
+            <div class="p-4 space-y-3">
+                <input type="hidden" id="sigTargetMemberId">
+                <p id="sigMemberNameLabel" class="text-xs font-bold text-blue-900"></p>
+                <div class="border-2 border-dashed border-gray-400 rounded-xl bg-slate-50 overflow-hidden">
+                    <canvas id="memberSigCanvas" class="w-full h-44 touch-none cursor-crosshair block"></canvas>
+                </div>
+                <div class="flex justify-between gap-2 pt-2">
+                    <button type="button" onclick="clearSigCanvas()" class="px-3 py-1.5 bg-gray-200 hover:bg-gray-300 text-gray-800 rounded-lg text-xs font-semibold cursor-pointer">សម្អាត</button>
+                    <div class="flex gap-2">
+                        <button type="button" onclick="closeModal('signaturePadModal')" class="px-3 py-1.5 bg-gray-100 text-gray-700 rounded-lg text-xs font-semibold cursor-pointer">បោះបង់</button>
+                        <button type="button" onclick="saveMemberSignature()" class="px-4 py-1.5 bg-blue-700 hover:bg-blue-800 text-white rounded-lg text-xs font-bold cursor-pointer">រក្សាទុកហត្ថលេខា</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. CONFIRMATION DIALOG MODAL -->
+    <div id="confirmModal" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-[70] hidden items-center justify-center p-3">
+        <div class="bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden border-2 border-red-600">
+            <div class="bg-red-600 text-white px-5 py-3 font-bold text-base" id="confirmTitle">បញ្ជាក់</div>
+            <div class="p-5 text-sm text-gray-700 leading-relaxed" id="confirmMessage">តើអ្នកប្រាកដជាចង់អនុវត្តសកម្មភាពនេះមែនទេ?</div>
+            <div class="bg-gray-100 px-5 py-3 flex justify-end gap-2">
+                <button onclick="closeModal('confirmModal')" class="px-4 py-2 bg-gray-300 hover:bg-gray-400 text-gray-800 rounded-lg text-xs font-bold cursor-pointer">បោះបង់</button>
+                <button id="confirmActionBtn" class="px-4 py-2 bg-red-600 hover:bg-red-700 text-white rounded-lg text-xs font-bold cursor-pointer">យល់ព្រម</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toastBox" class="fixed bottom-12 right-5 z-[80] transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none no-print">
+        <div id="toastContent" class="bg-gray-900 text-white px-5 py-3 rounded-xl shadow-2xl border-l-4 border-yellow-400 flex items-center gap-3 text-sm font-medium">
+            <span id="toastIcon">✅</span>
+            <span id="toastMessage">រក្សាទុកទិន្នន័យបានជោគជ័យ!</span>
+        </div>
+    </div>
+
+    <!-- FIXED CONTINUOUS MARQUEE FOOTER ACROSS ALL PAGES (HIDDEN ON PRINT) -->
+    <div id="globalCreditMarquee" class="fixed bottom-0 left-0 right-0 z-[90] bg-gradient-to-r from-[#1e3a8a] via-[#b91c1c] to-[#1e3a8a] text-yellow-300 border-t-2 border-yellow-400 py-1.5 overflow-hidden shadow-lg no-print">
+        <div class="animate-marquee-continuous font-bold text-xs sm:text-sm tracking-wide">
+            <span class="mx-8">រៀបរៀង និងរក្សាសិទ្ធិដោយលោកគ្រូជិន សារីម លេខទូរស័ព្ទៈ០៩៧ ៩៥២ ៩៦១២ បង្រៀននៅសាលាបឋមសិក្សា ធម្មមង្គល សូមអរគុណ!!!!!!!!</span>
+            <span class="mx-8">រៀបរៀង និងរក្សាសិទ្ធិដោយលោកគ្រូជិន សារីម លេខទូរស័ព្ទៈ០៩៧ ៩៥២ ៩៦១២ បង្រៀននៅសាលាបឋមសិក្សា ធម្មមង្គល សូមអរគុណ!!!!!!!!</span>
+            <span class="mx-8">រៀបរៀង និងរក្សាសិទ្ធិដោយលោកគ្រូជិន សារីម លេខទូរស័ព្ទៈ០៩៧ ៩៥២ ៩៦១២ បង្រៀននៅសាលាបឋមសិក្សា ធម្មមង្គល សូមអរគុណ!!!!!!!!</span>
+            <span class="mx-8">រៀបរៀង និងរក្សាសិទ្ធិដោយលោកគ្រូជិន សារីម លេខទូរស័ព្ទៈ០៩៧ ៩៥២ ៩៦១២ បង្រៀននៅសាលាបឋមសិក្សា ធម្មមង្គល សូមអរគុណ!!!!!!!!</span>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT LOGIC                                                      -->
+    <!-- ===================================================================== -->
+    <script>
+        // Storage Key
+        const STORAGE_KEY = 'somnab_cluster_data_2026_2027';
+
+        // Default Realistic SVG Avatar for Cluster Chair
+        const DEFAULT_CHAIR_AVATAR = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+                <rect width="300" height="400" fill="#f8fafc"/>
+                <circle cx="150" cy="135" r="62" fill="#e2b49a"/>
+                <path d="M88 125 C88 65, 212 65, 212 125 C212 95, 190 80, 150 80 C110 80, 88 95, 88 125 Z" fill="#1e293b"/>
+                <circle cx="130" cy="132" r="5" fill="#1e293b"/>
+                <circle cx="170" cy="132" r="5" fill="#1e293b"/>
+                <path d="M138 162 Q150 172 162 162" stroke="#7c2d12" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <rect x="130" y="190" width="40" height="35" fill="#d4a387"/>
+                <path d="M50 400 L65 255 Q150 220 235 255 L250 400 Z" fill="#0f172a"/>
+                <polygon points="150,235 120,235 150,315 180,235" fill="#ffffff"/>
+                <polygon points="150,245 142,265 146,355 150,365 154,355 158,265" fill="#1d4ed8"/>
+            </svg>
+        `);
+
+        const DEFAULT_SECRETARY_AVATAR = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+                <rect width="300" height="400" fill="#fefce8"/>
+                <path d="M82 140 C82 65, 218 65, 218 140 L225 230 L75 230 Z" fill="#1e293b"/>
+                <circle cx="150" cy="138" r="58" fill="#ebd0be"/>
+                <circle cx="131" cy="135" r="4.5" fill="#1e293b"/>
+                <circle cx="169" cy="135" r="4.5" fill="#1e293b"/>
+                <path d="M139 162 Q150 171 161 162" stroke="#991b1b" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <path d="M55 400 L70 250 Q150 225 230 250 L245 400 Z" fill="#0369a1"/>
+            </svg>
+        `);
+
+        // Initial Sample Data
+        function getInitialSampleData() {
+            const today = new Date().toISOString().split('T')[0];
+            return {
+                chair: {
+                    name: 'លោក សុខ សំណាង',
+                    gender: 'ប្រុស',
+                    position: 'ប្រធានកម្រងសំណាប / នាយកសាលា',
+                    school: 'សំណាប',
+                    phone: '012 889 900',
+                    photo: DEFAULT_CHAIR_AVATAR,
+                    signature: '',
+                    stamp: ''
+                },
+                secretary: {
+                    name: 'អ្នកគ្រូ ចាន់ សុភា',
+                    gender: 'ស្រី',
+                    position: 'លេខាធិការ / អ្នកកត់ត្រាកម្រង',
+                    school: 'សំណាប',
+                    phone: '096 554 433',
+                    photo: DEFAULT_SECRETARY_AVATAR,
+                    signature: ''
+                },
+                provinceDept: 'មន្ទីរអប់រំ យុវជន និងកីឡាខេត្ត/រាជធានី',
+                districtAdmin: 'ការិយាល័យអប់រំ យុវជន និងកីឡាក្រុង/ស្រុក/ខណ្ឌ',
+                moeysLogo: '',
+                members: [
+                    { id: 'm1', name: 'លោក សុខ សំណាង', gender: 'ប្រុស', role: 'ប្រធានកម្រង', school: 'សំណាប' },
+                    { id: 'm2', name: 'អ្នកគ្រូ ចាន់ សុភា', gender: 'ស្រី', role: 'បង្រៀន', school: 'សំណាប' },
+                    { id: 'm3', name: 'លោក កែវ វណ្ណា', gender: 'ប្រុស', role: 'នាយក', school: 'គុស' },
+                    { id: 'm4', name: 'អ្នកគ្រូ លី សុខា', gender: 'ស្រី', role: 'នាយិកា', school: 'តាតៃ' },
+                    { id: 'm5', name: 'លោក ហេង ពិសិដ្ឋ', gender: 'ប្រុស', role: 'បណ្ណារក្ស', school: 'ធម្មមង្គល' },
+                    { id: 'm6', name: 'អ្នកគ្រូ ម៉ៅ ចន្ធូ', gender: 'ស្រី', role: 'សហគមន៍', school: 'សំណាប' }
+                ],
+                minutes: [
+                    {
+                        id: 'min_sample_1',
+                        category: 'monthly',
+                        period: 'ខែវិច្ឆិកា ឆ្នាំ២០២៦',
+                        date: '2026-11-28',
+                        lunarDate: 'ថ្ងៃសៅរ៍ ៤រោច ខែកត្តិក ឆ្នាំមមី អដ្ឋស័ក ព.ស.២៥៧០',
+                        startTime: 'ម៉ោង ០៨:០០ ព្រឹក',
+                        endTime: 'ម៉ោង ១១:០០ ព្រឹក',
+                        location: 'សាលាបឋមសិក្សាសំណាប',
+                        chair: 'លោក សុខ សំណាង',
+                        secretary: 'អ្នកគ្រូ ចាន់ សុភា',
+                        totalPart: 6,
+                        femalePart: 3,
+                        absentPart: 0,
+                        permissionPart: 0,
+                        agenda: '១. ពិនិត្យវត្តមានសមាជិកកម្រងសំណាប\n២. បូកសរុបលទ្ធផលបង្រៀន និងរៀនប្រចាំខែវិច្ឆិកា\n៣. ផែនការត្រៀមប្រឡងប្រចាំខែធ្នូ និងការជួយសិស្សរៀនយឺត',
+                        discussion: 'អង្គប្រជុំបានពិភាក្សាយ៉ាងផុសផុលលើការអនុវត្តកម្មវិធីសិក្សាថ្មី ការគ្រប់គ្រងវត្តមានសិស្ស និងការចែករំលែកបទពិសោធន៍បង្រៀនថ្នាក់ដំបូង (ថ្នាក់ទី១ ដល់ទី៣) ដើម្បីពង្រឹងអំណាន និងគណិតវិទ្យា។',
+                        resolution: '១. គ្រប់សាលាក្នុងកម្រងត្រូវបន្តតាមដានអវត្តមានសិស្សជាប្រចាំ\n២. រៀបចំបង្រៀនបំប៉នបន្ថែមដល់សិស្សរៀនយឺតនៅរៀងរាល់ថ្ងៃព្រហស្បតិ៍\n៣. ប្រជុំបច្ចេកទេសកម្រងបន្ទាប់នៅចុងខែធ្នូ ឆ្នាំ២០២៦។'
+                    },
+                    {
+                        id: 'min_sample_2',
+                        category: 'semester',
+                        period: 'ឆមាសទី១ ឆ្នាំសិក្សា ២០២៦-២០២៧',
+                        date: '2026-12-04',
+                        lunarDate: 'ថ្ងៃសុក្រ ១០រោច ខែកត្តិក ឆ្នាំមមី អដ្ឋស័ក ព.ស.២៥៧០',
+                        startTime: 'ម៉ោង ០២:០០ រសៀល',
+                        endTime: 'ម៉ោង ០៤:៣០ រសៀល',
+                        location: 'ការិយាល័យកម្រងសំណាប',
+                        chair: 'លោក សុខ សំណាង',
+                        secretary: 'អ្នកគ្រូ ចាន់ សុភា',
+                        totalPart: 6,
+                        femalePart: 3,
+                        absentPart: 0,
+                        permissionPart: 0,
+                        agenda: '១. វាយតម្លៃលទ្ធផលប្រឡងឆមាសទី១\n២. ពិនិត្យបញ្ជីសារពើភណ្ឌ និងសម្ភារៈឧបទេស\n៣. លើកទិសដៅអនុវត្តឆមាសទី២',
+                        discussion: 'នាយកសាលានីមួយៗបានរាយការណ៍ពីអត្រាសិស្សជាប់ក្នុងឆមាសទី១ និងបញ្ហាប្រឈមមួយចំនួនពាក់ព័ន្ធនឹងសម្ភារៈសិក្សា។',
+                        resolution: 'ឯកភាពបូកសរុបរបាយការណ៍ឆមាសទី១ បញ្ជូនទៅការិយាល័យអប់រំ យុវជន និងកីឡា ឱ្យបានមុនថ្ងៃទី១៥ ខែធ្នូ។'
+                    }
+                ],
+                attendanceRecords: {
+                    [`monthly_${today}`]: {
+                        title: 'បញ្ជីវត្តមានប្រជុំប្រចាំខែ',
+                        records: {
+                            'm1': { status: 'present', note: '' },
+                            'm2': { status: 'present', note: '' },
+                            'm3': { status: 'present', note: '' },
+                            'm4': { status: 'present', note: '' },
+                            'm5': { status: 'permission', note: 'ជាប់រវល់ប្រជុំនៅស្រុក' },
+                            'm6': { status: 'present', note: '' }
+                        }
+                    }
+                }
+            };
+        }
+
+        // Global App State
+        let appData = {};
+        let currentAttendanceType = 'monthly';
+
+        // Load Data from LocalStorage
+        function loadAppData() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEY);
+                if (saved) {
+                    appData = JSON.parse(saved);
+                } else {
+                    appData = getInitialSampleData();
+                    persistData(false);
+                }
+            } catch (e) {
+                console.error('Error loading data:', e);
+                appData = getInitialSampleData();
+            }
+            updateDashboardUI();
+        }
+
+        // Persist Data to LocalStorage
+        function persistData(showNotification = false) {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+                const now = new Date();
+                const timeStr = now.toLocaleTimeString('km-KH', { hour: '2-digit', minute: '2-digit' });
+                document.getElementById('lastSavedStatus').textContent = `រក្សាទុកចុងក្រោយនៅម៉ោង ${timeStr}`;
+                updateDashboardUI();
+                if (showNotification) {
+                    showToast('រក្សាទុកទិន្នន័យទាំងអស់បានជោគជ័យ!', '✅');
+                }
+            } catch (e) {
+                showToast('មានបញ្ហាក្នុងការរក្សាទុកទិន្នន័យ (ទំហំរូបភាពធំពេក)', '⚠️');
+            }
+        }
+
+        // Update Dashboard Badges & Photos
+        function updateDashboardUI() {
+            document.getElementById('chairPhotoDisplay').src = appData.chair.photo || DEFAULT_CHAIR_AVATAR;
+            document.getElementById('dashChairNameBadge').textContent = appData.chair.name || 'មិនទាន់មានឈ្មោះ';
+            document.getElementById('dashSecNameBadge').textContent = appData.secretary.name || 'មិនទាន់មានឈ្មោះ';
+
+            const monthlyCount = appData.minutes.filter(m => m.category === 'monthly').length;
+            const semesterCount = appData.minutes.filter(m => m.category === 'semester').length;
+            const annualCount = appData.minutes.filter(m => m.category === 'annual').length;
+
+            document.getElementById('badgeMonthlyMin').textContent = monthlyCount;
+            document.getElementById('badgeSemesterMin').textContent = semesterCount;
+            document.getElementById('badgeAnnualMin').textContent = annualCount;
+
+            document.getElementById('footerTotalMembers').textContent = `${appData.members.length} នាក់`;
+            document.getElementById('footerTotalMinutes').textContent = `${appData.minutes.length} ច្បាប់`;
+
+            // Update MoEYS Custom Logo if uploaded
+            if (appData.moeysLogo) {
+                const imgTag = `<img src="${appData.moeysLogo}" alt="Logo" class="w-full h-full object-contain drop-shadow">`;
+                document.getElementById('headerLogoLeft').innerHTML = imgTag;
+                document.getElementById('headerLogoRight').innerHTML = imgTag;
+            }
+        }
+
+        function manualSaveData() {
+            persistData(true);
+        }
+
+        function handleExitApp() {
+            // Close any open modals first, or confirm closing tab
+            const openModals = document.querySelectorAll('.fixed.flex');
+            if (openModals.length > 0) {
+                openModals.forEach(m => {
+                    m.classList.add('hidden');
+                    m.classList.remove('flex');
+                });
+                showToast('បានត្រឡប់មកកាន់ផ្ទាំងដើមវិញ', '🏠');
+            } else {
+                openConfirmDialog(
+                    'បិទកម្មវិធី / Exit',
+                    'ទិន្នន័យរបស់អ្នកត្រូវបានរក្សាទុករួចរាល់ហើយ។ តើអ្នកចង់ចាកចេញពីផ្ទាំងកម្មវិធីនេះមែនទេ?',
+                    () => {
+                        persistData(false);
+                        window.close();
+                        showToast('សូមបិទផ្ទាំង Browser នេះដោយផ្ទាល់ (Ctrl + W)', '👋');
+                    }
+                );
+            }
+        }
+
+        function confirmClearData() {
+            openConfirmDialog(
+                'សម្អាតទិន្នន័យចាស់',
+                'តើអ្នកពិតជាចង់លុបទិន្នន័យកំណត់ហេតុ និងវត្តមានចាស់ៗទាំងអស់ ហើយកំណត់ឡើងវិញមែនទេ? សកម្មភាពនេះមិនអាចត្រឡប់ក្រោយបានទេ!',
+                () => {
+                    localStorage.removeItem(STORAGE_KEY);
+                    appData = getInitialSampleData();
+                    persistData(false);
+                    showToast('បានសម្អាតទិន្នន័យចាស់ៗរួចរាល់!', '🧹');
+                }
+            );
+        }
+
+        function exportBackupJSON() {
+            const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(appData, null, 2));
+            const downloadAnchor = document.createElement('a');
+            downloadAnchor.setAttribute("href", dataStr);
+            downloadAnchor.setAttribute("download", `ទិន្នន័យកម្រងសំណាប_${new Date().toISOString().slice(0,10)}.json`);
+            document.body.appendChild(downloadAnchor);
+            downloadAnchor.click();
+            downloadAnchor.remove();
+            showToast('បានទាញយកឯកសារបម្រុងទុក (JSON) ជោគជ័យ!', '📥');
+        }
+
+        // =====================================================================
+        // PROFILE MODAL LOGIC (ប្រធានកម្រង & អ្នកកត់ត្រា & ត្រា/ហត្ថលេខា/Logo)
+        // =====================================================================
+        const BLANK_PLACEHOLDER = `data:image/svg+xml;utf8,` + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 80"><rect width="100" height="80" fill="#f8fafc"/><text x="50" y="45" font-size="11" text-anchor="middle" fill="#94a3b8">មិនទាន់មាន</text></svg>`);
+
+        function openProfileModal(role) {
+            const person = appData[role];
+            document.getElementById('profileRole').value = role;
+            document.getElementById('profileModalTitle').textContent = role === 'chair' ? 'ព័ត៌មានប្រធានកម្រង' : 'ព័ត៌មានអ្នកកត់ត្រា';
+            document.getElementById('profName').value = person.name || '';
+            document.getElementById('profGender').value = person.gender || 'ប្រុស';
+            document.getElementById('profPosition').value = person.position || '';
+            document.getElementById('profPhone').value = person.phone || '';
+            document.getElementById('profSchool').value = person.school || '';
+            document.getElementById('profProvinceDept').value = appData.provinceDept || 'មន្ទីរអប់រំ យុវជន និងកីឡាខេត្ត/រាជធានី';
+            document.getElementById('profDistrictAdmin').value = appData.districtAdmin || 'ការិយាល័យអប់រំ យុវជន និងកីឡាក្រុង/ស្រុក/ខណ្ឌ';
+            
+            document.getElementById('profilePreviewImg').src = person.photo || (role === 'chair' ? DEFAULT_CHAIR_AVATAR : DEFAULT_SECRETARY_AVATAR);
+            document.getElementById('signaturePreviewImg').src = person.signature || BLANK_PLACEHOLDER;
+            document.getElementById('stampPreviewImg').src = appData.chair.stamp || BLANK_PLACEHOLDER;
+            document.getElementById('logoPreviewImg').src = appData.moeysLogo || BLANK_PLACEHOLDER;
+
+            document.getElementById('profilePhotoInput').value = '';
+            document.getElementById('signaturePhotoInput').value = '';
+            document.getElementById('stampPhotoInput').value = '';
+            document.getElementById('logoPhotoInput').value = '';
+            openModal('profileModal');
+        }
+
+        function previewUploadImg(event, targetImgId, maxW) {
+            const file = event.target.files[0];
+            if (!file) return;
+            compressImage(file, maxW, maxW, (base64) => {
+                document.getElementById(targetImgId).src = base64;
+            });
+        }
+
+        function handleQuickPhotoChange(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            compressImage(file, 300, 400, (base64) => {
+                appData.chair.photo = base64;
+                persistData(true);
+            });
+        }
+
+        function saveProfile(event) {
+            event.preventDefault();
+            const role = document.getElementById('profileRole').value;
+            const sigSrc = document.getElementById('signaturePreviewImg').src;
+            const stampSrc = document.getElementById('stampPreviewImg').src;
+            const logoSrc = document.getElementById('logoPreviewImg').src;
+
+            appData[role] = {
+                ...appData[role],
+                name: document.getElementById('profName').value.trim(),
+                gender: document.getElementById('profGender').value,
+                position: document.getElementById('profPosition').value.trim(),
+                phone: document.getElementById('profPhone').value.trim(),
+                school: document.getElementById('profSchool').value.trim(),
+                photo: document.getElementById('profilePreviewImg').src,
+                signature: sigSrc.includes('មិនទាន់មាន') ? '' : sigSrc
+            };
+
+            appData.chair.stamp = stampSrc.includes('មិនទាន់មាន') ? '' : stampSrc;
+            appData.moeysLogo = logoSrc.includes('មិនទាន់មាន') ? '' : logoSrc;
+            appData.provinceDept = document.getElementById('profProvinceDept').value.trim();
+            appData.districtAdmin = document.getElementById('profDistrictAdmin').value.trim();
+
+            persistData(true);
+            closeModal('profileModal');
+        }
+
+        // Image Compression Helper (to keep LocalStorage lightweight)
+        function compressImage(file, maxW, maxH, callback) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    let width = img.width;
+                    let height = img.height;
+
+                    if (width > maxW) {
+                        height *= maxW / width;
+                        width = maxW;
+                    }
+                    if (height > maxH) {
+                        width *= maxH / height;
+                        height = maxH;
+                    }
+
+                    canvas.width = width;
+                    canvas.height = height;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, width, height);
+                    callback(canvas.toDataURL('image/png', 0.85));
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // Helper: Convert Khmer or Arabic Numbers into Khmer Spoken Words (Replacing ALL digits with words)
+        function convertTextNumbersToKhmerWords(text) {
+            if (!text) return '';
+            const khmerDigitsMap = { '០': '0', '១': '1', '២': '2', '៣': '3', '៤': '4', '៥': '5', '៦': '6', '៧': '7', '៨': '8', '៩': '9' };
+            
+            function numberToWords(numStr) {
+                const normalized = numStr.replace(/[០-៩]/g, d => khmerDigitsMap[d]);
+                const n = parseInt(normalized, 10);
+                if (isNaN(n)) return numStr;
+                if (n === 0) return 'សូន្យ';
+
+                const ones = ['', 'មួយ', 'ពីរ', 'បី', 'បួន', 'ប្រាំ', 'ប្រាំមួយ', 'ប្រាំពីរ', 'ប្រាំបី', 'ប្រាំបួន'];
+                const tens = ['', 'ដប់', 'ម្ភៃ', 'សាមសិប', 'សែសិប', 'ហាសិប', 'ហុកសិប', 'ចិតសិប', 'ប៉ែតសិប', 'កៅសិប'];
+
+                function belowThousand(num) {
+                    let res = '';
+                    if (num >= 100) {
+                        res += ones[Math.floor(num / 100)] + 'រយ';
+                        num %= 100;
+                    }
+                    if (num >= 10) {
+                        res += tens[Math.floor(num / 10)];
+                        num %= 10;
+                    }
+                    if (num > 0) {
+                        res += ones[num];
+                    }
+                    return res;
+                }
+
+                if (n >= 1000000) return numStr;
+                if (n >= 1000) {
+                    const th = Math.floor(n / 1000);
+                    const rem = n % 1000;
+                    return belowThousand(th) + 'ពាន់' + (rem > 0 ? belowThousand(rem) : '');
+                }
+                return belowThousand(n);
+            }
+
+            // 1. Expand ព.ស. abbreviation to full spoken words
+            let processed = text.replace(/ព\.ស\.?/g, 'ពុទ្ធសករាជ');
+
+            // 2. Handle Time format like ០៨:០០ or 08:30 -> ប្រាំបី or ប្រាំបី និងសាមសិបនាទី
+            processed = processed.replace(/([០-៩0-9]{1,2})\s*[:：]\s*([០-៩0-9]{2})/g, (match, hStr, mStr) => {
+                const normM = parseInt(mStr.replace(/[០-៩]/g, d => khmerDigitsMap[d]), 10);
+                const hWords = numberToWords(hStr);
+                if (normM === 0) return hWords;
+                return `${hWords} និង${numberToWords(mStr)}នាទី`;
+            });
+
+            // 3. Convert numbers to Khmer words EXCEPT list item prefixes (e.g., "១.", "២.", "១-") at start of lines
+            const khmerDigits = ['០', '១', '២', '៣', '៤', '៥', '៦', '៧', '៨', '៩'];
+            const toKhmerDigit = (s) => s.replace(/[0-9]/g, d => khmerDigits[parseInt(d, 10)]);
+
+            return processed.replace(/(^|\n)(\s*[០-៩0-9]+[\.\-\)\/])|([០-៩0-9]+)/g, (match, lineStart, listPrefix, numToken) => {
+                if (listPrefix) {
+                    return lineStart + toKhmerDigit(listPrefix);
+                }
+                return numberToWords(numToken);
+            });
+        }
+
+        function saveAsPDFDirect() {
+            previewAndPrintMinute();
+            setTimeout(() => {
+                showToast('សូមជ្រើសរើស Destination ជា "Save as PDF" នៅក្នុងផ្ទាំងបោះពុម្ព!', '📄');
+                window.print();
+            }, 400);
+        }
+
+        function exportMinuteToWord() {
+            const category = document.getElementById('minuteCategory').value;
+            const catTitle = category === 'monthly' ? 'កំណត់ហេតុប្រជុំប្រចាំខែ' :
+                             category === 'semester' ? 'កំណត់ហេតុប្រជុំប្រចាំឆមាស' : 'កំណត់ហេតុប្រជុំប្រចាំឆ្នាំ';
+            
+            const shouldConvertNums = document.getElementById('convertNumbersToWords')?.checked;
+            const fmtWords = (str) => shouldConvertNums ? convertTextNumbersToKhmerWords(str) : str;
+
+            const rawLunarFooter = document.getElementById('minLunarDate').value.trim();
+            const rawSolarFooter = formatKhmerDate(document.getElementById('minDate').value);
+
+            const period = fmtWords(document.getElementById('minPeriod').value || '....................');
+            const dateStr = fmtWords(rawSolarFooter);
+            const lunarDate = fmtWords(rawLunarFooter);
+            const startTime = fmtWords(document.getElementById('minStartTime').value || '....................');
+            const endTime = fmtWords(document.getElementById('minEndTime').value || '....................');
+            const location = fmtWords(document.getElementById('minLocation').value || '....................');
+            const chair = document.getElementById('minChair').value || '....................';
+            const secretary = document.getElementById('minSecretary').value || '....................';
+            
+            const totalPart = fmtWords(document.getElementById('minTotalPart').value || '0');
+            const femalePart = fmtWords(document.getElementById('minFemalePart').value || '0');
+            const absentPart = fmtWords(document.getElementById('minAbsentPart').value || '0');
+            const permPart = fmtWords(document.getElementById('minPermissionPart').value || '0');
+
+            const agenda = escapeHtml(fmtWords(document.getElementById('minAgenda').value)).replace(/\n/g, '<br>');
+            const discussion = escapeHtml(fmtWords(document.getElementById('minDiscussion').value)).replace(/\n/g, '<br>');
+            const resolution = escapeHtml(fmtWords(document.getElementById('minResolution').value)).replace(/\n/g, '<br>');
+            const lunarText = lunarDate ? `ត្រូវនឹង${escapeHtml(lunarDate)} ` : '';
+
+            const chairSigWord = appData.chair.signature ? `<img src="${appData.chair.signature}" width="110" height="50" style="object-fit:contain;"><br>` : '<br><br><br>';
+            const stampWord = appData.chair.stamp ? `<img src="${appData.chair.stamp}" width="75" height="75" style="object-fit:contain;">` : '';
+            const secSigWord = appData.secretary.signature ? `<img src="${appData.secretary.signature}" width="110" height="50" style="object-fit:contain;"><br>` : '<br><br><br>';
+
+            const wordBody = `
+                <div style="text-align:center; font-family:'Moul','Khmer OS Muol Light',serif; font-size:12pt; line-height:1.6;">
+                    <div>ព្រះរាជាណាចក្រកម្ពុជា</div>
+                    <div>ជាតិ សាសនា ព្រះមហាក្សត្រ</div>
+                    <div>***</div>
+                </div>
+                <div style="font-family:'Kantumruy Pro','Khmer OS Battambang',sans-serif; font-size:11pt; font-weight:bold; line-height:1.5; margin-top:6pt;">
+                    <div>ក្រសួងអប់រំ យុវជន និងកីឡា</div>
+                    <div>${escapeHtml(appData.provinceDept || 'មន្ទីរអប់រំ យុវជន និងកីឡាខេត្ត/រាជធានី')}</div>
+                    <div>${escapeHtml(appData.districtAdmin || 'ការិយាល័យអប់រំ យុវជន និងកីឡាក្រុង/ស្រុក/ខណ្ឌ')}</div>
+                    <div style="font-family:'Moul','Khmer OS Muol Light',serif;">កម្រងសំណាប</div>
+                </div>
+                <div style="text-align:center; margin:14pt 0 10pt 0;">
+                    <div style="font-family:'Moul','Khmer OS Muol Light',serif; font-size:12pt; text-decoration:underline;">${catTitle}</div>
+                    <div style="font-weight:bold; margin-top:4pt;">${escapeHtml(period)} (${fmtWords('ឆ្នាំសិក្សា ២០២៦-២០២៧')})</div>
+                </div>
+                <div style="text-align:justify; line-height:1.7;">
+                    <p style="text-indent:28pt;">${lunarText}នៅថ្ងៃទី <b>${escapeHtml(dateStr)}</b> ចាប់ផ្តើមពី<b>${escapeHtml(startTime)}</b> នៅ<b>${escapeHtml(location)}</b> បានបើកកិច្ចប្រជុំកម្រងសំណាប ក្រោមអធិបតីភាពរបស់ <b>${escapeHtml(chair)}</b> ប្រធានកម្រងសំណាប និងមានអ្នកកត់ត្រាឈ្មោះ <b>${escapeHtml(secretary)}</b>។</p>
+                    <p><b>១. សមាសភាពចូលរួម៖</b> <i>(បញ្ជីវត្តមានជូនភ្ជាប់)</i></p>
+                    <p style="margin-left:20pt;">- សមាសភាពចូលរួមសរុប៖ <b>${escapeHtml(totalPart)} នាក់</b> (ស្រី <b>${escapeHtml(femalePart)} នាក់</b>)</p>
+                    <p style="margin-left:20pt;">- អវត្តមាន៖ <b>${escapeHtml(absentPart)} នាក់</b> (មានច្បាប់៖ <b>${escapeHtml(permPart)} នាក់</b>)</p>
+                    <p><b>២. របៀបវារៈនៃអង្គប្រជុំ៖</b></p>
+                    <div style="margin-left:20pt;">${agenda || '...........................................................'}</div>
+                    <p><b>៣. ខ្លឹមសារពិភាក្សា៖</b></p>
+                    <div style="margin-left:20pt;">${discussion || '...........................................................'}</div>
+                    <p><b>៤. សេចក្តីសម្រេចរបស់អង្គប្រជុំ៖</b></p>
+                    <div style="margin-left:20pt;">${resolution || '...........................................................'}</div>
+                    <p style="text-indent:28pt; margin-top:8pt;">កិច្ចប្រជុំបានបញ្ចប់នៅ<b>${escapeHtml(endTime)}</b> ថ្ងៃ ខែ ឆ្នាំដដែល ក្រោមបរិយាកាសរីករាយ សាមគ្គីភាព និងស្និទ្ធស្នាលបំផុត។</p>
+                </div>
+                <table style="width:100%; border-collapse:collapse; margin-top:24pt; text-align:center; font-size:11pt;">
+                    <tr>
+                        <td style="width:50%; vertical-align:top;">
+                            <div style="font-weight:bold;">បានឃើញ និងឯកភាព</div>
+                            <div style="font-family:'Moul','Khmer OS Muol Light',serif; font-size:10pt; margin-top:3pt;">ប្រធានកម្រងសំណាប</div>
+                            <div style="margin:4pt 0;">${stampWord}${chairSigWord}</div>
+                            <div style="font-weight:bold;">${escapeHtml(chair)}</div>
+                        </td>
+                        <td style="width:50%; vertical-align:top;">
+                            <div style="font-style:italic; font-size:10pt;">${rawLunarFooter ? escapeHtml(rawLunarFooter) + '<br>' : ''}ត្រូវនឹងថ្ងៃទី ${escapeHtml(rawSolarFooter)}</div>
+                            <div style="font-family:'Moul','Khmer OS Muol Light',serif; font-size:10pt; margin-top:3pt;">អ្នកកត់ត្រា</div>
+                            <div style="margin:4pt 0;">${secSigWord}</div>
+                            <div style="font-weight:bold;">${escapeHtml(secretary)}</div>
+                        </td>
+                    </tr>
+                </table>
+            `;
+
+            downloadWordDocument(wordBody, `${catTitle}_${document.getElementById('minDate').value || '2026'}.doc`);
+        }
+
+        function downloadWordDocument(innerHTML, filename) {
+            const fullHtml = `
+                <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+                <head><meta charset='utf-8'><title>Export Word</title>
+                <style>
+                    @page { size: A4; margin: 1.5cm 2cm; }
+                    body { font-family: 'Kantumruy Pro', 'Khmer OS Battambang', serif; font-size: 11pt; color: #000; }
+                </style>
+                </head><body>${innerHTML}</body></html>
+            `;
+            const blob = new Blob(['\ufeff', fullHtml], { type: 'application/msword' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = filename;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+            showToast('បានទាញយកឯកសារ Word (.doc) ជោគជ័យ!', '📝');
+        }
+
+        function autoFillLunarDateFromSolar() {
+            const solarVal = document.getElementById('minDate').value;
+            if (solarVal) {
+                document.getElementById('minLunarDate').value = getKhmerLunarDateString(solarVal);
+            }
+        }
+
+        function onMinuteDateChange() {
+            autoFillLunarDateFromSolar();
+            syncParticipantsFromAttendance(false);
+        }
+
+        function getAttendanceTypeForMinuteCategory(category) {
+            if (category === 'semester') return 'semester_meeting';
+            return 'monthly';
+        }
+
+        function openAttendanceFromMinute() {
+            const category = document.getElementById('minuteCategory').value;
+            const minDate = document.getElementById('minDate').value;
+            const attType = getAttendanceTypeForMinuteCategory(category);
+            if (minDate) {
+                document.getElementById('attDateSelector').value = minDate;
+            }
+            openAttendanceModal(attType);
+        }
+
+        // Auto-sync participants count from Attendance records into Meeting Minutes
+        function syncParticipantsFromAttendance(notify = false) {
+            const category = document.getElementById('minuteCategory').value;
+            const minDate = document.getElementById('minDate').value || new Date().toISOString().split('T')[0];
+            const primaryType = getAttendanceTypeForMinuteCategory(category);
+
+            // Look for exact date match first, otherwise find latest attendance record of that type or any type
+            let targetRecord = appData.attendanceRecords[`${primaryType}_${minDate}`]
+                || appData.attendanceRecords[`semester_${minDate}`]
+                || appData.attendanceRecords[`monthly_${minDate}`];
+
+            if (!targetRecord) {
+                const matchingKeys = Object.keys(appData.attendanceRecords)
+                    .filter(k => k.startsWith(primaryType + '_'))
+                    .sort()
+                    .reverse();
+                if (matchingKeys.length > 0) {
+                    targetRecord = appData.attendanceRecords[matchingKeys[0]];
+                }
+            }
+
+            let presentCount = 0;
+            let presentFemale = 0;
+            let absentCount = 0;
+            let permissionCount = 0;
+
+            if (targetRecord && targetRecord.records) {
+                appData.members.forEach(mem => {
+                    const rec = targetRecord.records[mem.id];
+                    const status = rec ? rec.status : 'present';
+                    if (status === 'present') {
+                        presentCount++;
+                        if (mem.gender === 'ស្រី') presentFemale++;
+                    } else if (status === 'permission') {
+                        permissionCount++;
+                    } else if (status === 'absent') {
+                        absentCount++;
+                    }
+                });
+            } else {
+                presentCount = appData.members.length;
+                presentFemale = appData.members.filter(m => m.gender === 'ស្រី').length;
+            }
+
+            document.getElementById('minTotalPart').value = presentCount;
+            document.getElementById('minFemalePart').value = presentFemale;
+            document.getElementById('minAbsentPart').value = absentCount;
+            document.getElementById('minPermissionPart').value = permissionCount;
+
+            if (notify) {
+                showToast(`បានទាញយកទិន្នន័យវត្តមាន៖ ចូលរួម ${presentCount} នាក់ (ស្រី ${presentFemale} នាក់)`, '🔄');
+            }
+        }
+
+        function openMinutesModal(category) {
+            document.getElementById('minuteCategory').value = category;
+            const titles = {
+                'monthly': 'កំណត់ហេតុប្រជុំប្រចាំខែ',
+                'semester': 'កំណត់ហេតុប្រជុំប្រចាំឆមាស',
+                'annual': 'កំណត់ហេតុប្រជុំប្រចាំឆ្នាំ'
+            };
+            const periodLabels = {
+                'monthly': 'ប្រចាំខែ (វិច្ឆិកា ដល់ កញ្ញា) *',
+                'semester': 'ប្រចាំឆមាស (ឆមាសទី១ / ឆមាសទី២) *',
+                'annual': 'ប្រចាំឆ្នាំសិក្សា *'
+            };
+            document.getElementById('minutesModalTitle').textContent = titles[category];
+            document.getElementById('lblPeriod').textContent = periodLabels[category];
+
+            renderPeriodInputByCategory(category);
+            renderSavedMinutesList(category);
+            resetMinuteForm();
+            openModal('minutesModal');
+        }
+
+        // Render dropdown or input field for Meeting Period (ខែ / ឆមាស / ឆ្នាំ)
+        function renderPeriodInputByCategory(category) {
+            const container = document.getElementById('minPeriodContainer');
+            if (!container) return;
+
+            if (category === 'monthly') {
+                const months = [
+                    'ខែវិច្ឆិកា ឆ្នាំ២០២៦', 'ខែធ្នូ ឆ្នាំ២០២៦',
+                    'ខែមករា ឆ្នាំ២០២៧', 'ខែកុម្ភៈ ឆ្នាំ២០២៧', 'ខែមីនា ឆ្នាំ២០២៧',
+                    'ខែមេសា ឆ្នាំ២០២៧', 'ខែឧសភា ឆ្នាំ២០២៧', 'ខែមិថុនា ឆ្នាំ២០២៧',
+                    'ខែកក្កដា ឆ្នាំ២០២៧', 'ខែសីហា ឆ្នាំ២០២៧', 'ខែកញ្ញា ឆ្នាំ២០២៧'
+                ];
+                container.innerHTML = `<select id="minPeriod" required class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-blue-600 outline-none">
+                    ${months.map(m => `<option value="${m}">${m}</option>`).join('')}
+                </select>`;
+            } else if (category === 'semester') {
+                const semesters = [
+                    'ឆមាសទី១ ឆ្នាំសិក្សា ២០២៦-២០២៧',
+                    'ឆមាសទី២ ឆ្នាំសិក្សា ២០២៦-២០២៧'
+                ];
+                container.innerHTML = `<select id="minPeriod" required class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-blue-600 outline-none">
+                    ${semesters.map(s => `<option value="${s}">${s}</option>`).join('')}
+                </select>`;
+            } else {
+                container.innerHTML = `<input type="text" id="minPeriod" value="ប្រចាំឆ្នាំសិក្សា ២០២៦-២០២៧" required class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 outline-none">`;
+            }
+        }
+
+        function renderSavedMinutesList(category) {
+            const listContainer = document.getElementById('savedMinutesList');
+            const searchQuery = (document.getElementById('minuteSearchInput')?.value || '').toLowerCase().trim();
+            const filtered = appData.minutes.filter(m => {
+                const matchCat = m.category === category;
+                const matchSearch = !searchQuery || 
+                    (m.period && m.period.toLowerCase().includes(searchQuery)) ||
+                    (m.location && m.location.toLowerCase().includes(searchQuery)) ||
+                    (m.agenda && m.agenda.toLowerCase().includes(searchQuery));
+                return matchCat && matchSearch;
+            });
+            document.getElementById('minutesListCount').textContent = filtered.length;
+
+            if (filtered.length === 0) {
+                listContainer.innerHTML = `<div class="text-center text-gray-500 text-xs py-8 bg-white rounded-lg border border-dashed">មិនមានទិន្នន័យកំណត់ហេតុត្រូវនឹងការស្វែងរកទេ</div>`;
+                return;
+            }
+
+            listContainer.innerHTML = filtered.map(item => `
+                <div class="bg-white p-3 rounded-xl border border-gray-200 hover:border-blue-500 shadow-sm transition">
+                    <div class="flex justify-between items-start gap-2">
+                        <div class="cursor-pointer flex-1" onclick="editMinuteEntry('${item.id}')">
+                            <h5 class="font-bold text-blue-900 text-sm">${escapeHtml(item.period)}</h5>
+                            <p class="text-xs text-gray-500 mt-0.5">📅 ${formatKhmerDate(item.date)} | 📍 ${escapeHtml(item.location)}</p>
+                        </div>
+                        <button onclick="deleteMinuteEntry('${item.id}')" title="លុប" class="text-red-500 hover:text-red-700 p-1 cursor-pointer">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+                        </button>
+                    </div>
+                    <div class="mt-2 pt-2 border-t flex justify-end gap-2">
+                        <button onclick="editMinuteEntry('${item.id}')" class="text-xs text-blue-700 hover:underline font-medium cursor-pointer">កែសម្រួល</button>
+                        <span class="text-gray-300">|</span>
+                        <button onclick="editMinuteEntry('${item.id}'); previewAndPrintMinute();" class="text-xs text-emerald-700 hover:underline font-medium cursor-pointer">បោះពុម្ព</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function resetMinuteForm() {
+            const category = document.getElementById('minuteCategory').value;
+            renderPeriodInputByCategory(category);
+            document.getElementById('minuteId').value = '';
+            const todayIso = new Date().toISOString().split('T')[0];
+            document.getElementById('minDate').value = todayIso;
+            document.getElementById('minLunarDate').value = getKhmerLunarDateString(todayIso);
+            document.getElementById('minStartTime').value = 'ម៉ោង ០៨:០០ ព្រឹក';
+            document.getElementById('minEndTime').value = 'ម៉ោង ១១:០០ ព្រឹក';
+            document.getElementById('minLocation').value = appData.chair.school || 'សាលាបឋមសិក្សាសំណាប';
+            document.getElementById('minChair').value = appData.chair.name || '';
+            document.getElementById('minSecretary').value = appData.secretary.name || '';
+            syncParticipantsFromAttendance(false);
+            document.getElementById('minAgenda').value = '';
+            const discEl = document.getElementById('minDiscussion');
+            const resEl = document.getElementById('minResolution');
+            discEl.value = '';
+            resEl.value = '';
+            delete discEl.dataset.manualEdit;
+            delete resEl.dataset.manualEdit;
+        }
+
+        function handleAgendaAutoDraft() {
+            const discEl = document.getElementById('minDiscussion');
+            const resEl = document.getElementById('minResolution');
+            if (!discEl.dataset.manualEdit && !resEl.dataset.manualEdit) {
+                autoGenerateMinutesFromAgenda(false);
+            }
+        }
+
+        function editMinuteEntry(id) {
+            const item = appData.minutes.find(m => m.id === id);
+            if (!item) return;
+
+            document.getElementById('minuteId').value = item.id;
+            document.getElementById('minuteCategory').value = item.category;
+            renderPeriodInputByCategory(item.category);
+
+            const periodEl = document.getElementById('minPeriod');
+            if (periodEl.tagName === 'SELECT') {
+                const exists = Array.from(periodEl.options).some(opt => opt.value === item.period);
+                if (!exists && item.period) {
+                    const opt = document.createElement('option');
+                    opt.value = item.period;
+                    opt.textContent = item.period;
+                    periodEl.appendChild(opt);
+                }
+            }
+            periodEl.value = item.period || '';
+
+            document.getElementById('minDate').value = item.date || '';
+            document.getElementById('minLunarDate').value = item.lunarDate || getKhmerLunarDateString(item.date);
+            document.getElementById('minStartTime').value = item.startTime || '';
+            document.getElementById('minEndTime').value = item.endTime || '';
+            document.getElementById('minLocation').value = item.location || '';
+            document.getElementById('minChair').value = item.chair || '';
+            document.getElementById('minSecretary').value = item.secretary || '';
+            document.getElementById('minTotalPart').value = item.totalPart || 0;
+            document.getElementById('minFemalePart').value = item.femalePart || 0;
+            document.getElementById('minAbsentPart').value = item.absentPart || 0;
+            document.getElementById('minPermissionPart').value = item.permissionPart || 0;
+            document.getElementById('minAgenda').value = item.agenda || '';
+
+            const discEl = document.getElementById('minDiscussion');
+            const resEl = document.getElementById('minResolution');
+            discEl.value = item.discussion || '';
+            resEl.value = item.resolution || '';
+            discEl.dataset.manualEdit = 'true';
+            resEl.dataset.manualEdit = 'true';
+        }
+
+        // Auto-Generate Full Administrative Discussion & Resolution from Agenda Items (Gemini AI + Offline Smart Fallback)
+        async function autoGenerateMinutesFromAgenda(forceOverwrite = true) {
+            const rawAgenda = document.getElementById('minAgenda').value.trim();
+            if (!rawAgenda) {
+                if (forceOverwrite) {
+                    showToast('សូមបញ្ចូល «របៀបវារៈនៃអង្គប្រជុំ» ជាមុនសិន!', '⚠️');
+                    document.getElementById('minAgenda').focus();
+                }
+                return;
+            }
+            if (forceOverwrite) {
+                delete document.getElementById('minDiscussion').dataset.manualEdit;
+                delete document.getElementById('minResolution').dataset.manualEdit;
+            }
+
+            const chairName = document.getElementById('minChair').value.trim() || appData.chair.name || 'ប្រធានកម្រង';
+            const periodText = document.getElementById('minPeriod').value.trim() || 'តាមកាលកំណត់';
+            const category = document.getElementById('minuteCategory').value;
+            const catLabel = category === 'monthly' ? 'ប្រចាំខែ' : (category === 'semester' ? 'ប្រចាំឆមាស' : 'ប្រចាំឆ្នាំ');
+            const tot = document.getElementById('minTotalPart').value || '0';
+            const fem = document.getElementById('minFemalePart').value || '0';
+            const abs = document.getElementById('minAbsentPart').value || '0';
+            const perm = document.getElementById('minPermissionPart').value || '0';
+
+            // Try Gemini API when user explicitly clicks the AI button for rich contextual Khmer administrative writing
+            if (forceOverwrite) {
+                const btn = document.getElementById('btnAutoWriteMinutes');
+                const origHtml = btn ? btn.innerHTML : '';
+                if (btn) {
+                    btn.disabled = true;
+                    btn.innerHTML = '<span>⏳ កំពុងសរសេរកំណត់ហេតុដោយ AI...</span>';
+                }
+                try {
+                    const apiKey = "";
+                    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+                    const promptText = `អ្នកគឺជាលេខាធិការរដ្ឋបាលអប់រំដ៏ជំនាញនៅកម្ពុជា។ សូមសរសេរខ្លឹមសារកំណត់ហេតុប្រជុំ${catLabel} (${periodText}) របស់ «កម្រងសំណាប» (រួមមានសាលាបឋមសិក្សាសំណាប គុស តាតៃ និងធម្មមង្គល) ក្រោមអធិបតីភាព ${chairName} សមាសភាពចូលរួមសរុប ${tot} នាក់ (ស្រី ${fem} នាក់) អវត្តមាន ${abs} នាក់ និងមានច្បាប់ ${perm} នាក់ ដោយផ្អែកលើរបៀបវារៈខាងក្រោម៖\n${rawAgenda}\n\nសូមឆ្លើយតបជា JSON តាមទម្រង់ {"discussion": "...", "resolution": "..."} ដោយប្រើភាសារដ្ឋបាលខ្មែរផ្លូវការ ក្បោះក្បាយ មានលេខរៀងតាមរបៀបវារៈនីមួយៗ។`;
+                    
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            contents: [{ parts: [{ text: promptText }] }],
+                            generationConfig: {
+                                responseMimeType: "application/json",
+                                responseSchema: {
+                                    type: "OBJECT",
+                                    properties: {
+                                        discussion: { type: "STRING" },
+                                        resolution: { type: "STRING" }
+                                    },
+                                    required: ["discussion", "resolution"]
+                                }
+                            }
+                        })
+                    });
+                    if (response.ok) {
+                        const result = await response.json();
+                        const jsonText = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+                        if (jsonText) {
+                            const parsed = JSON.parse(jsonText);
+                            if (parsed.discussion && parsed.resolution) {
+                                document.getElementById('minDiscussion').value = parsed.discussion;
+                                document.getElementById('minResolution').value = parsed.resolution;
+                                if (btn) {
+                                    btn.disabled = false;
+                                    btn.innerHTML = origHtml;
+                                }
+                                showToast('បានសរសេរខ្លឹមសារពិភាក្សា និងសេចក្តីសម្រេចពេញលេញដោយ AI!', '✨');
+                                return;
+                            }
+                        }
+                    }
+                } catch (err) {
+                    // Fallback gracefully to offline Khmer template engine
+                } finally {
+                    if (btn) {
+                        btn.disabled = false;
+                        btn.innerHTML = origHtml;
+                    }
+                }
+            }
+
+            const lines = rawAgenda.split(/\n+/).map(l => l.trim()).filter(l => l.length > 0);
+            const khmerNums = ['១', '២', '៣', '៤', '៥', '៦', '៧', '៨', '៩', '១០', '១១', '១២'];
+
+            let discussionParts = [];
+            let resolutionParts = [];
+
+            lines.forEach((line, index) => {
+                const numPrefix = khmerNums[index] || String(index + 1);
+                // Strip leading numbering like "១.", "1)", "-", etc.
+                const cleanTopic = line.replace(/^[០-៩0-9]+[\.\)\-\s]+|^[\-\*\•]\s*/, '').trim();
+                const lowerTopic = cleanTopic;
+
+                let discBody = '';
+                let resBody = '';
+
+                if (lowerTopic.includes('វត្តមាន') || lowerTopic.includes('បើកអង្គប្រជុំ')) {
+                    discBody = `បន្ទាប់ពីពិនិត្យបញ្ជីវត្តមានរួចមក ឃើញថាសមាជិកកម្រងសំណាបបានអញ្ជើញចូលរួមសរុបចំនួន ${tot} នាក់ (ស្រី ${fem} នាក់) អវត្តមានចំនួន ${abs} នាក់ និងមានច្បាប់ចំនួន ${perm} នាក់។ គណៈអធិបតី (${chairName}) បានថ្លែងមតិស្វាគមន៍ និងប្រកាសបើកអង្គប្រជុំតាមរបៀបវារៈដែលបានគ្រោងទុក។`;
+                    resBody = `អង្គប្រជុំបានឯកភាពទទួលស្គាល់សមាសភាពចូលរួម និងបន្តតាមដានវត្តមានលោកគ្រូ អ្នកគ្រូ និងសិស្សានុសិស្សឱ្យបានជាប់ជាប្រចាំ។`;
+                } else if (lowerTopic.includes('បូកសរុប') || lowerTopic.includes('លទ្ធផល') || lowerTopic.includes('របាយការណ៍') || lowerTopic.includes('វាយតម្លៃ')) {
+                    discBody = `តំណាងសាលារៀនទាំងបួនក្នុងកម្រងសំណាប (សំណាប គុស តាតៃ ធម្មមង្គល) បានឡើងរាយការណ៍អំពីវឌ្ឍនភាពការងារគ្រប់គ្រង ការបង្រៀន និងរៀន លទ្ធផលសិក្សារបស់សិស្ស${catLabel} (${periodText}) ព្រមទាំងបានលើកឡើងពីចំណុចខ្លាំង និងបញ្ហាប្រឈមមួយចំនួនដើម្បីពិភាក្សាដោះស្រាយរួមគ្នា។`;
+                    resBody = `អង្គប្រជុំបានវាយតម្លៃខ្ពស់ចំពោះកិច្ចខិតខំប្រឹងប្រែងរបស់គណៈគ្រប់គ្រងសាលា និងលោកគ្រូ អ្នកគ្រូទាំងអស់ ព្រមទាំងឯកភាពបូកសរុបរបាយការណ៍${catLabel}បញ្ជូនទៅការិយាល័យអប់រំ យុវជន និងកីឡា តាមកាលកំណត់។`;
+                } else if (lowerTopic.includes('បច្ចេកទេស') || lowerTopic.includes('បង្រៀន') || lowerTopic.includes('សិស្ស') || lowerTopic.includes('ប្រឡង') || lowerTopic.includes('អំណាន') || lowerTopic.includes('គណិត')) {
+                    discBody = `អង្គប្រជុំបានពិភាក្សាផ្លាស់ប្តូរបទពិសោធន៍យ៉ាងផុសផុលលើវិធីសាស្ត្របង្រៀនថ្មី ការប្រើប្រាស់សម្ភារៈឧបទេស ការរៀបចំតេស្តវាយតម្លៃការសិក្សា និងវិធានការជួយបំប៉នបន្ថែមដល់សិស្សដែលរៀនយឺត ជាពិសេសនៅកម្រិតថ្នាក់ដំបូង។`;
+                    resBody = `គ្រប់សាលារៀនក្នុងកម្រងត្រូវរៀបចំថ្នាក់បង្រៀនបំប៉នដល់សិស្សរៀនយឺត បន្តធ្វើការប្រជុំបច្ចេកទេសតាមកម្រិតថ្នាក់ និងចុះនិเทศថ្នាក់រៀនជាប្រចាំដើម្បីលើកកម្ពស់គុណភាពអប់រំ។`;
+                } else if (lowerTopic.includes('ទិសដៅ') || lowerTopic.includes('ផែនការ') || lowerTopic.includes('បន្ត')) {
+                    discBody = `គណៈអធិបតីបានដាក់ចេញនូវផែនការសកម្មភាពអាទិភាពសម្រាប់អនុវត្តបន្ត ដោយផ្តោតលើការពង្រឹងវិន័យ សោភ័ណភាពបរិស្ថានសាលារៀន អនាម័យទឹកស្អាត និងកិច្ចសហការជាមួយសហគមន៍ និងមាតាបិតាសិស្ស។`;
+                    resBody = `សមាជិកអង្គប្រជុំទាំងអស់បានឯកភាពទទួលយកទិសដៅការងារបន្ត ទៅអនុវត្តតាមអង្គភាពសាលារៀនរៀងៗខ្លួនប្រកបដោយស្មារតីទទួលខុសត្រូវខ្ពស់។`;
+                } else if (lowerTopic.includes('ផ្សេងៗ') || lowerTopic.includes('បញ្ហាផ្សេង')) {
+                    discBody = `សមាជិកអង្គប្រជុំបានលើកឡើងនូវសំណូមពរ និងបញ្ហាពាក់ព័ន្ធនឹងការគ្រប់គ្រងរដ្ឋបាល សម្ភារៈសិក្សា និងការសម្របសម្រួលការងារផ្ទៃក្នុងកម្រង ដើម្បីឱ្យគណៈអធិបតីជួយបំភ្លឺ និងដោះស្រាយ។`;
+                    resBody = `គណៈអធិបតីបានបកស្រាយបំភ្លឺរាល់ចម្ងល់ និងទទួលយកសំណូមពរទាំងអស់ ដើម្បីរៀបចំផែនការសម្របសម្រួលដោះស្រាយជាបន្តបន្ទាប់។`;
+                } else {
+                    discBody = `អង្គប្រជុំបានលើកយកប្រធានបទស្តីពី «${cleanTopic}» មកពិនិត្យ និងពិភាក្សាយ៉ាងល្អិតល្អន់ ដោយមានការចូលរួមផ្តល់មតិយោបល់ស្ថាបនាពីសំណាក់នាយក នាយិកា និងលោកគ្រូ អ្នកគ្រូជាសមាជិកកម្រងយ៉ាងសកម្ម។`;
+                    resBody = `អង្គប្រជុំបានឯកភាពជាឯកច្ឆន្ទលើខ្លឹមសារស្តីពី «${cleanTopic}» និងប្រគល់ភារកិច្ចជូនសាលារៀនទាំងអស់ក្នុងកម្រងសំណាប ចាត់តាំងអនុវត្តឱ្យមានប្រសិទ្ធភាពខ្ពស់។`;
+                }
+
+                discussionParts.push(`${numPrefix}. ខ្លឹមសារស្តីពី ${cleanTopic}៖\n   ${discBody}`);
+                resolutionParts.push(`${numPrefix}. ${resBody}`);
+            });
+
+            document.getElementById('minDiscussion').value = discussionParts.join('\n\n');
+            document.getElementById('minResolution').value = resolutionParts.join('\n');
+            if (forceOverwrite) {
+                showToast('បានសរសេរខ្លឹមសារពិភាក្សា និងសេចក្តីសម្រេចពេញលេញដោយស្វ័យប្រវត្តិ!', '✨');
+            }
+        }
+
+        function saveMinuteEntry(event) {
+            event.preventDefault();
+            const id = document.getElementById('minuteId').value;
+            const category = document.getElementById('minuteCategory').value;
+
+            const entry = {
+                id: id || 'min_' + Date.now(),
+                category: category,
+                period: document.getElementById('minPeriod').value.trim(),
+                date: document.getElementById('minDate').value,
+                lunarDate: document.getElementById('minLunarDate').value.trim(),
+                startTime: document.getElementById('minStartTime').value.trim(),
+                endTime: document.getElementById('minEndTime').value.trim(),
+                location: document.getElementById('minLocation').value.trim(),
+                chair: document.getElementById('minChair').value.trim(),
+                secretary: document.getElementById('minSecretary').value.trim(),
+                totalPart: Number(document.getElementById('minTotalPart').value) || 0,
+                femalePart: Number(document.getElementById('minFemalePart').value) || 0,
+                absentPart: Number(document.getElementById('minAbsentPart').value) || 0,
+                permissionPart: Number(document.getElementById('minPermissionPart').value) || 0,
+                agenda: document.getElementById('minAgenda').value.trim(),
+                discussion: document.getElementById('minDiscussion').value.trim(),
+                resolution: document.getElementById('minResolution').value.trim()
+            };
+
+            if (id) {
+                const idx = appData.minutes.findIndex(m => m.id === id);
+                if (idx !== -1) appData.minutes[idx] = entry;
+            } else {
+                appData.minutes.unshift(entry);
+                document.getElementById('minuteId').value = entry.id;
+            }
+
+            persistData(true);
+            renderSavedMinutesList(category);
+        }
+
+        function deleteMinuteEntry(id) {
+            openConfirmDialog('លុបកំណត់ហេតុ', 'តើអ្នកពិតជាចង់លុបកំណត់ហេតុនេះចេញមែនទេ?', () => {
+                const category = document.getElementById('minuteCategory').value;
+                appData.minutes = appData.minutes.filter(m => m.id !== id);
+                persistData(false);
+                renderSavedMinutesList(category);
+                resetMinuteForm();
+                showToast('បានលុបកំណត់ហេតុរួចរាល់', '🗑️');
+            });
+        }
+
+        // Generate Official Khmer Administrative Document for Printing
+        function previewAndPrintMinute() {
+            const category = document.getElementById('minuteCategory').value;
+            const catTitle = category === 'monthly' ? 'កំណត់ហេតុប្រជុំប្រចាំខែ' :
+                             category === 'semester' ? 'កំណត់ហេតុប្រជុំប្រចាំឆមាស' : 'កំណត់ហេតុប្រជុំប្រចាំឆ្នាំ';
+            
+            const shouldConvertNums = document.getElementById('convertNumbersToWords')?.checked;
+            const fmtWords = (str) => shouldConvertNums ? convertTextNumbersToKhmerWords(str) : str;
+
+            // Raw values with Khmer digits for footer signature block
+            const rawLunarFooter = document.getElementById('minLunarDate').value.trim();
+            const rawSolarFooter = formatKhmerDate(document.getElementById('minDate').value);
+
+            // Spoken words values for document body
+            const period = fmtWords(document.getElementById('minPeriod').value || '....................');
+            const dateStr = fmtWords(rawSolarFooter);
+            const lunarDate = fmtWords(rawLunarFooter);
+            const startTime = fmtWords(document.getElementById('minStartTime').value || '....................');
+            const endTime = fmtWords(document.getElementById('minEndTime').value || '....................');
+            const location = fmtWords(document.getElementById('minLocation').value || '....................');
+            const chair = document.getElementById('minChair').value || '....................';
+            const secretary = document.getElementById('minSecretary').value || '....................';
+            const totalPart = fmtWords(document.getElementById('minTotalPart').value || '0');
+            const femalePart = fmtWords(document.getElementById('minFemalePart').value || '0');
+            const absentPart = fmtWords(document.getElementById('minAbsentPart').value || '0');
+            const permPart = fmtWords(document.getElementById('minPermissionPart').value || '0');
+            
+            const rawAgenda = fmtWords(document.getElementById('minAgenda').value);
+            const rawDiscussion = fmtWords(document.getElementById('minDiscussion').value);
+            const rawResolution = fmtWords(document.getElementById('minResolution').value);
+
+            const agenda = escapeHtml(rawAgenda).replace(/\n/g, '<br>');
+            const discussion = escapeHtml(rawDiscussion).replace(/\n/g, '<br>');
+            const resolution = escapeHtml(rawResolution).replace(/\n/g, '<br>');
+
+            const lunarText = lunarDate ? `ត្រូវនឹង${escapeHtml(lunarDate)} ` : '';
+            const chairSigHTML = appData.chair.signature ? `<img src="${appData.chair.signature}" class="h-14 mx-auto object-contain">` : `<div class="h-14"></div>`;
+            const stampHTML = appData.chair.stamp ? `<img src="${appData.chair.stamp}" class="w-20 h-20 object-contain opacity-85 absolute -top-2 left-1/2 -translate-x-1/2 pointer-events-none">` : '';
+            const secSigHTML = appData.secretary.signature ? `<img src="${appData.secretary.signature}" class="h-14 mx-auto object-contain">` : `<div class="h-14"></div>`;
+
+            const printHTML = `
+                <div class="text-center font-moul text-base leading-relaxed">
+                    <div>ព្រះរាជាណាចក្រកម្ពុជា</div>
+                    <div>ជាតិ សាសនា ព្រះមហាក្សត្រ</div>
+                    <div class="text-xs tracking-widest mt-1">***</div>
+                </div>
+
+                <div class="mt-2 font-semibold text-xs leading-relaxed">
+                    <div>ក្រសួងអប់រំ យុវជន និងកីឡា</div>
+                    <div>${escapeHtml(appData.provinceDept || 'មន្ទីរអប់រំ យុវជន និងកីឡាខេត្ត/រាជធានី')}</div>
+                    <div>${escapeHtml(appData.districtAdmin || 'ការិយាល័យអប់រំ យុវជន និងកីឡាក្រុង/ស្រុក/ខណ្ឌ')}</div>
+                    <div class="font-moul text-xs mt-1">កម្រងសំណាប</div>
+                </div>
+
+                <div class="text-center mt-5 mb-4">
+                    <h2 class="font-moul text-base underline">${catTitle}</h2>
+                    <p class="font-bold mt-1">${escapeHtml(period)} (${fmtWords('ឆ្នាំសិក្សា ២០២៦-២០២៧')})</p>
+                </div>
+
+                <div class="space-y-2 text-justify">
+                    <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${lunarText}នៅថ្ងៃទី <strong>${escapeHtml(dateStr)}</strong> ចាប់ផ្តើមពី<strong>${escapeHtml(startTime)}</strong> នៅ<strong>${escapeHtml(location)}</strong> បានបើកកិច្ចប្រជុំកម្រងសំណាប ក្រោមអធិបតីភាពរបស់ <strong>${escapeHtml(chair)}</strong> ប្រធានកម្រងសំណាប និងមានអ្នកកត់ត្រាឈ្មោះ <strong>${escapeHtml(secretary)}</strong>។</p>
+                    
+                    <p><strong>១. សមាសភាពចូលរួម៖</strong> <span class="italic">(បញ្ជីវត្តមានជូនភ្ជាប់)</span></p>
+                    <p class="pl-6">- សមាសភាពចូលរួមសរុប៖ <strong>${escapeHtml(totalPart)} នាក់</strong> (ស្រី <strong>${escapeHtml(femalePart)} នាក់</strong>)</p>
+                    <p class="pl-6">- អវត្តមាន៖ <strong>${escapeHtml(absentPart)} នាក់</strong> (មានច្បាប់៖ <strong>${escapeHtml(permPart)} នាក់</strong>)</p>
+
+                    <p class="pt-2"><strong>២. របៀបវារៈនៃអង្គប្រជុំ៖</strong></p>
+                    <div class="pl-6">${agenda || '...........................................................'}</div>
+
+                    <p class="pt-2"><strong>៣. ខ្លឹមសារពិភាក្សា៖</strong></p>
+                    <div class="pl-6">${discussion || '...........................................................'}</div>
+
+                    <p class="pt-2"><strong>៤. សេចក្តីសម្រេចរបស់អង្គប្រជុំ៖</strong></p>
+                    <div class="pl-6">${resolution || '...........................................................'}</div>
+
+                    <p class="pt-3">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;កិច្ចប្រជុំបានបញ្ចប់នៅ<strong>${escapeHtml(endTime)}</strong> ថ្ងៃ ខែ ឆ្នាំដដែល ក្រោមបរិយាកាសរីករាយ សាមគ្គីភាព និងស្និទ្ធស្នាលបំផុត។</p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-8 mt-10 text-center">
+                    <div class="relative">
+                        <p class="font-semibold">បានឃើញ និងឯកភាព</p>
+                        <p class="font-moul text-xs mt-1">ប្រធានកម្រងសំណាប</p>
+                        <div class="relative my-1">
+                            ${stampHTML}
+                            ${chairSigHTML}
+                        </div>
+                        <p class="font-bold">${escapeHtml(chair)}</p>
+                    </div>
+                    <div>
+                        <p class="italic text-xs leading-relaxed">${rawLunarFooter ? escapeHtml(rawLunarFooter) + '<br>' : ''}ត្រូវនឹងថ្ងៃទី ${escapeHtml(rawSolarFooter)}</p>
+                        <p class="font-moul text-xs mt-1">អ្នកកត់ត្រា</p>
+                        <div class="my-1">
+                            ${secSigHTML}
+                        </div>
+                        <p class="font-bold">${escapeHtml(secretary)}</p>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('printArea').innerHTML = printHTML;
+            openModal('printPreviewModal');
+        }
+
+        function exportAttendanceToWord() {
+            const key = getCurrentAttendanceKey();
+            const dayData = appData.attendanceRecords[key]?.records || {};
+            const sessionTitle = document.getElementById('attSessionTitle').value || 'បញ្ជីវត្តមាន';
+            const dateStr = formatKhmerDate(document.getElementById('attDateSelector').value);
+            const lunarStr = getKhmerLunarDateString(document.getElementById('attDateSelector').value);
+
+            const rowsHTML = appData.members.map((mem, idx) => {
+                const rec = dayData[mem.id] || { status: 'present', phone: '', note: '', other: '' };
+                const statusText = rec.status === 'present' ? '✓' : (rec.status === 'permission' ? 'ច' : 'អ');
+                const reasonText = rec.status === 'absent' ? (rec.note || '') : '';
+                const phoneVal = rec.phone || mem.phone || '';
+                const otherVal = rec.other || '';
+                const sigCell = rec.sigData ? `<img src="${rec.sigData}" width="65" height="28" style="object-fit:contain;">` : '';
+                return `
+                    <tr>
+                        <td style="border:1px solid #000; padding:4pt; text-align:center;">${idx + 1}</td>
+                        <td style="border:1px solid #000; padding:4pt; font-weight:bold;">${escapeHtml(mem.name)}</td>
+                        <td style="border:1px solid #000; padding:4pt; text-align:center;">${escapeHtml(mem.gender)}</td>
+                        <td style="border:1px solid #000; padding:4pt;">${escapeHtml(mem.role)}</td>
+                        <td style="border:1px solid #000; padding:4pt;">${escapeHtml(mem.school)}</td>
+                        <td style="border:1px solid #000; padding:4pt; text-align:center; font-weight:bold;">${statusText}</td>
+                        <td style="border:1px solid #000; padding:4pt;">${escapeHtml(reasonText)}</td>
+                        <td style="border:1px solid #000; padding:4pt; text-align:center;">${escapeHtml(phoneVal)}</td>
+                        <td style="border:1px solid #000; padding:2pt; text-align:center;">${sigCell}</td>
+                        <td style="border:1px solid #000; padding:4pt;">${escapeHtml(otherVal)}</td>
+                    </tr>
+                `;
+            }).join('');
+
+            const chairSigWord = appData.chair.signature ? `<img src="${appData.chair.signature}" width="110" height="50" style="object-fit:contain;"><br>` : '<br><br><br>';
+            const stampWord = appData.chair.stamp ? `<img src="${appData.chair.stamp}" width="75" height="75" style="object-fit:contain;">` : '';
+            const secSigWord = appData.secretary.signature ? `<img src="${appData.secretary.signature}" width="110" height="50" style="object-fit:contain;"><br>` : '<br><br><br>';
+
+            const wordBody = `
+                <div style="text-align:center; font-family:'Moul','Khmer OS Muol Light',serif; font-size:12pt; line-height:1.6;">
+                    <div>ព្រះរាជាណាចក្រកម្ពុជា</div>
+                    <div>ជាតិ សាសនា ព្រះមហាក្សត្រ</div>
+                </div>
+                <div style="font-size:11pt; font-weight:bold; line-height:1.5; margin-top:6pt;">
+                    <div>ក្រសួងអប់រំ យុវជន និងកីឡា</div>
+                    <div>${escapeHtml(appData.provinceDept || 'មន្ទីរអប់រំ យុវជន និងកីឡាខេត្ត/រាជធានី')}</div>
+                    <div>${escapeHtml(appData.districtAdmin || 'ការិយាល័យអប់រំ យុវជន និងកីឡាក្រុង/ស្រុក/ខណ្ឌ')}</div>
+                    <div style="font-family:'Moul','Khmer OS Muol Light',serif;">កម្រងសំណាប</div>
+                </div>
+                <div style="text-align:center; margin:12pt 0;">
+                    <div style="font-family:'Moul','Khmer OS Muol Light',serif; font-size:12pt; text-decoration:underline;">${escapeHtml(sessionTitle)}</div>
+                    <div style="font-size:10.5pt; margin-top:4pt;">កាលបរិច្ឆេទ៖ ថ្ងៃទី ${dateStr}</div>
+                </div>
+                <table style="width:100%; border-collapse:collapse; font-size:10.5pt;">
+                    <thead>
+                        <tr style="background:#f3f4f6;">
+                            <th style="border:1px solid #000; padding:4pt; width:28pt;">ល.រ</th>
+                            <th style="border:1px solid #000; padding:4pt;">គោត្តនាម និងនាម</th>
+                            <th style="border:1px solid #000; padding:4pt; width:35pt;">ភេទ</th>
+                            <th style="border:1px solid #000; padding:4pt;">តួនាទី</th>
+                            <th style="border:1px solid #000; padding:4pt;">សាលារៀន</th>
+                            <th style="border:1px solid #000; padding:4pt; width:45pt;">វត្តមាន</th>
+                            <th style="border:1px solid #000; padding:4pt; width:80pt;">មូលហេតុអវត្តមាន</th>
+                            <th style="border:1px solid #000; padding:4pt; width:70pt;">លេខទូរស័ព្ទ</th>
+                            <th style="border:1px solid #000; padding:4pt; width:70pt;">ហត្ថលេខា</th>
+                            <th style="border:1px solid #000; padding:4pt; width:55pt;">ផ្សេងៗ</th>
+                        </tr>
+                    </thead>
+                    <tbody>${rowsHTML}</tbody>
+                </table>
+                <div style="margin-top:10pt; font-size:10.5pt; font-weight:bold; line-height:1.6;">
+                    <div>- សមាជិកសរុប៖ ${document.getElementById('sumTotal').textContent} នាក់ (ស្រី ${document.getElementById('sumTotalF').textContent} នាក់)</div>
+                    <div>- វត្តមាន៖ ${document.getElementById('sumPresent').textContent} នាក់ (ស្រី ${document.getElementById('sumPresentF').textContent} នាក់)</div>
+                    <div>- មានច្បាប់៖ ${document.getElementById('sumPermission').textContent} នាក់ (ស្រី ${document.getElementById('sumPermissionF').textContent} នាក់) | អវត្តមាន៖ ${document.getElementById('sumAbsent').textContent} នាក់ (ស្រី ${document.getElementById('sumAbsentF').textContent} នាក់)</div>
+                </div>
+                <table style="width:100%; border-collapse:collapse; margin-top:20pt; text-align:center; font-size:10.5pt;">
+                    <tr>
+                        <td style="width:50%; vertical-align:top;">
+                            <div style="font-weight:bold;">បានឃើញ និងឯកភាព</div>
+                            <div style="font-family:'Moul','Khmer OS Muol Light',serif; font-size:10pt; margin-top:3pt;">ប្រធានកម្រងសំណាប</div>
+                            <div style="margin:4pt 0;">${stampWord}${chairSigWord}</div>
+                            <div style="font-weight:bold;">${escapeHtml(appData.chair.name)}</div>
+                        </td>
+                        <td style="width:50%; vertical-align:top;">
+                            <div style="font-style:italic; font-size:10pt;">${lunarStr}<br>ត្រូវនឹងថ្ងៃទី ${dateStr}</div>
+                            <div style="font-family:'Moul','Khmer OS Muol Light',serif; font-size:10pt; margin-top:3pt;">អ្នកកត់ត្រា</div>
+                            <div style="margin:4pt 0;">${secSigWord}</div>
+                            <div style="font-weight:bold;">${escapeHtml(appData.secretary.name)}</div>
+                        </td>
+                    </tr>
+                </table>
+            `;
+
+            downloadWordDocument(wordBody, `${sessionTitle}_${document.getElementById('attDateSelector').value || '2026'}.doc`);
+        }
+
+        function openAttendanceModal(type) {
+            currentAttendanceType = type || 'monthly';
+            const titles = {
+                'monthly': 'បញ្ជីវត្តមានប្រចាំខែ',
+                'semester': 'បញ្ជីវត្តមានប្រចាំឆមាស',
+                'semester_meeting': 'បញ្ជីបូកសរុបវត្តមានប្រជុំប្រចាំឆមាស'
+            };
+            document.getElementById('attendanceModalTitle').textContent = titles[currentAttendanceType] || 'បញ្ជីវត្តមាន';
+            const dateInput = document.getElementById('attDateSelector');
+            if (!dateInput.value) {
+                dateInput.value = new Date().toISOString().split('T')[0];
+            }
+            document.getElementById('attSessionTitle').value = (titles[currentAttendanceType] || 'បញ្ជីវត្តមាន') + ' ឆ្នាំសិក្សា ២០២៦-២០២៧';
+            resetMemberForm();
+            renderAttendanceTable();
+            openModal('attendanceModal');
+        }
+
+        function getCurrentAttendanceKey() {
+            const dateVal = document.getElementById('attDateSelector').value || new Date().toISOString().split('T')[0];
+            return `${currentAttendanceType}_${dateVal}`;
+        }
+
+        function renderAttendanceTable() {
+            const key = getCurrentAttendanceKey();
+            if (!appData.attendanceRecords[key]) {
+                appData.attendanceRecords[key] = {
+                    title: document.getElementById('attSessionTitle').value,
+                    records: {}
+                };
+            }
+
+            const dayData = appData.attendanceRecords[key].records;
+            const tbody = document.getElementById('attendanceTableBody');
+
+            if (appData.members.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="11" class="text-center p-6 text-gray-500">មិនទាន់មានឈ្មោះសមាជិកនៅឡើយទេ សូមបន្ថែមខាងលើ</td></tr>`;
+                updateAttendanceSummary();
+                return;
+            }
+
+            tbody.innerHTML = appData.members.map((mem, index) => {
+                const rec = dayData[mem.id] || { status: 'present', note: '', phone: mem.phone || '', other: '' };
+                if (rec.phone === undefined) rec.phone = mem.phone || '';
+                if (rec.other === undefined) rec.other = '';
+                dayData[mem.id] = rec;
+
+                const isAbsent = rec.status === 'absent';
+                const reasonCell = isAbsent
+                    ? `<input type="text" id="absentReason_${mem.id}" value="${escapeHtml(rec.note || '')}" onchange="updateMemberAbsentReason('${mem.id}', this.value)" placeholder="បំពេញមូលហេតុអវត្តមាន..." class="w-full px-2 py-1 border border-red-400 rounded text-xs focus:ring-2 focus:ring-red-500 outline-none bg-red-50 text-red-900">`
+                    : `<span class="text-gray-400 text-[11px] italic block text-center">-</span>`;
+
+                return `
+                    <tr class="hover:bg-blue-50/60 transition">
+                        <td class="border border-gray-300 p-2 text-center font-medium">${index + 1}</td>
+                        <td class="border border-gray-300 p-2 font-semibold text-gray-800">${escapeHtml(mem.name)}</td>
+                        <td class="border border-gray-300 p-2 text-center">${escapeHtml(mem.gender)}</td>
+                        <td class="border border-gray-300 p-2 text-gray-700">${escapeHtml(mem.role)}</td>
+                        <td class="border border-gray-300 p-2 text-gray-700">${escapeHtml(mem.school)}</td>
+                        <td class="border border-gray-300 p-2">
+                            <div class="flex items-center justify-center gap-1">
+                                <button type="button" onclick="setMemberStatus('${mem.id}', 'present')" 
+                                    class="px-2 py-1 rounded text-xs font-bold cursor-pointer transition ${rec.status === 'present' ? 'bg-emerald-600 text-white shadow' : 'bg-gray-100 text-gray-600 hover:bg-emerald-100'}">
+                                    ✓
+                                </button>
+                                <button type="button" onclick="setMemberStatus('${mem.id}', 'permission')" 
+                                    class="px-2 py-1 rounded text-xs font-bold cursor-pointer transition ${rec.status === 'permission' ? 'bg-amber-500 text-white shadow' : 'bg-gray-100 text-gray-600 hover:bg-amber-100'}">
+                                    ច
+                                </button>
+                                <button type="button" onclick="setMemberStatus('${mem.id}', 'absent')" 
+                                    class="px-2 py-1 rounded text-xs font-bold cursor-pointer transition ${rec.status === 'absent' ? 'bg-red-600 text-white shadow' : 'bg-gray-100 text-gray-600 hover:bg-red-100'}">
+                                    អ
+                                </button>
+                            </div>
+                        </td>
+                        <td class="border border-gray-300 p-1.5">
+                            ${reasonCell}
+                        </td>
+                        <td class="border border-gray-300 p-1.5 text-center">
+                            <input type="text" value="${escapeHtml(rec.phone || '')}" onchange="updateMemberPhone('${mem.id}', this.value)" placeholder="បំពេញលេខ..." class="w-full px-2 py-1 border border-gray-300 rounded text-xs text-center focus:ring-2 focus:ring-blue-600 outline-none bg-white">
+                        </td>
+                        <td class="border border-gray-300 p-1.5 text-center">
+                            ${rec.sigData 
+                                ? `<div class="flex flex-col items-center gap-0.5">
+                                     <img src="${rec.sigData}" alt="Sig" class="h-8 object-contain mx-auto">
+                                     <button type="button" onclick="openSignaturePad('${mem.id}')" class="text-[10px] text-blue-600 hover:underline cursor-pointer">កែស៊ីញ៉េ</button>
+                                   </div>`
+                                : `<button type="button" onclick="openSignaturePad('${mem.id}')" class="px-2 py-1 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 rounded text-[11px] font-medium cursor-pointer">
+                                     ✍️ ចុះហត្ថលេខា
+                                   </button>`
+                            }
+                        </td>
+                        <td class="border border-gray-300 p-1.5 text-center">
+                            <input type="text" value="${escapeHtml(rec.other || '')}" onchange="updateMemberOther('${mem.id}', this.value)" placeholder="ផ្សេងៗ..." class="w-full px-2 py-1 border border-gray-300 rounded text-xs focus:ring-2 focus:ring-blue-600 outline-none bg-white">
+                        </td>
+                        <td class="border border-gray-300 p-2 text-center">
+                            <div class="flex items-center justify-center gap-2">
+                                <button type="button" onclick="editMember('${mem.id}')" class="text-blue-600 hover:text-blue-800 text-xs font-bold cursor-pointer" title="កែប្រែ">✎</button>
+                                <button type="button" onclick="removeMember('${mem.id}')" class="text-red-500 hover:text-red-700 font-bold cursor-pointer" title="លុប">&times;</button>
+                            </div>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+
+            updateAttendanceSummary();
+        }
+
+        function setMemberStatus(memId, status) {
+            const key = getCurrentAttendanceKey();
+            if (!appData.attendanceRecords[key].records[memId]) {
+                appData.attendanceRecords[key].records[memId] = { status: status, note: '', phone: '' };
+            } else {
+                appData.attendanceRecords[key].records[memId].status = status;
+            }
+            persistData(false);
+            renderAttendanceTable();
+            if (status === 'absent') {
+                const reasonInput = document.getElementById(`absentReason_${memId}`);
+                if (reasonInput) reasonInput.focus();
+            }
+            if (!document.getElementById('minutesModal').classList.contains('hidden')) {
+                syncParticipantsFromAttendance(false);
+            }
+        }
+
+        function updateMemberAbsentReason(memId, reasonVal) {
+            const key = getCurrentAttendanceKey();
+            if (!appData.attendanceRecords[key].records[memId]) {
+                appData.attendanceRecords[key].records[memId] = { status: 'absent', note: reasonVal.trim(), phone: '' };
+            } else {
+                appData.attendanceRecords[key].records[memId].note = reasonVal.trim();
+            }
+            persistData(false);
+        }
+
+        function updateMemberPhone(memId, phoneVal) {
+            const key = getCurrentAttendanceKey();
+            const cleanPhone = phoneVal.trim();
+            if (!appData.attendanceRecords[key].records[memId]) {
+                appData.attendanceRecords[key].records[memId] = { status: 'present', note: '', phone: cleanPhone, other: '' };
+            } else {
+                appData.attendanceRecords[key].records[memId].phone = cleanPhone;
+            }
+            const mem = appData.members.find(m => m.id === memId);
+            if (mem) mem.phone = cleanPhone;
+            persistData(false);
+        }
+
+        function updateMemberOther(memId, otherVal) {
+            const key = getCurrentAttendanceKey();
+            const cleanOther = otherVal.trim();
+            if (!appData.attendanceRecords[key].records[memId]) {
+                appData.attendanceRecords[key].records[memId] = { status: 'present', note: '', phone: '', other: cleanOther };
+            } else {
+                appData.attendanceRecords[key].records[memId].other = cleanOther;
+            }
+            persistData(false);
+        }
+
+        function markAllPresent() {
+            const key = getCurrentAttendanceKey();
+            appData.members.forEach(mem => {
+                if (!appData.attendanceRecords[key].records[mem.id]) {
+                    appData.attendanceRecords[key].records[mem.id] = { status: 'present', note: '' };
+                } else {
+                    appData.attendanceRecords[key].records[mem.id].status = 'present';
+                }
+            });
+            persistData(false);
+            renderAttendanceTable();
+            if (!document.getElementById('minutesModal').classList.contains('hidden')) {
+                syncParticipantsFromAttendance(false);
+            }
+            showToast('បានធីកវត្តមានទាំងអស់រួចរាល់!', '✓');
+        }
+
+        function saveMemberForm(event) {
+            event.preventDefault();
+            const editId = document.getElementById('editMemId').value;
+            const memberObj = {
+                id: editId || 'm_' + Date.now(),
+                name: document.getElementById('newMemName').value.trim(),
+                gender: document.getElementById('newMemGender').value,
+                role: document.getElementById('newMemRole').value.trim(),
+                school: document.getElementById('newMemSchool').value.trim()
+            };
+
+            if (editId) {
+                const idx = appData.members.findIndex(m => m.id === editId);
+                if (idx !== -1) appData.members[idx] = memberObj;
+                showToast('បានកែប្រែព័ត៌មានសមាជិកជោគជ័យ!', '✏️');
+            } else {
+                appData.members.push(memberObj);
+                showToast('បានបន្ថែមសមាជិកថ្មីក្នុងបញ្ជី!', '👤');
+            }
+
+            resetMemberForm();
+            persistData(false);
+            renderAttendanceTable();
+        }
+
+        function editMember(memId) {
+            const mem = appData.members.find(m => m.id === memId);
+            if (!mem) return;
+            document.getElementById('editMemId').value = mem.id;
+            document.getElementById('newMemName').value = mem.name;
+            document.getElementById('newMemGender').value = mem.gender;
+            document.getElementById('newMemRole').value = mem.role;
+            document.getElementById('newMemSchool').value = mem.school;
+            document.getElementById('memberSubmitBtn').textContent = 'រក្សាទុក';
+            document.getElementById('memberCancelEditBtn').classList.remove('hidden');
+        }
+
+        function resetMemberForm() {
+            document.getElementById('editMemId').value = '';
+            document.getElementById('newMemName').value = '';
+            document.getElementById('newMemGender').value = 'ប្រុស';
+            document.getElementById('newMemRole').value = 'បង្រៀន';
+            document.getElementById('newMemSchool').value = 'សំណាប';
+            document.getElementById('memberSubmitBtn').textContent = '+ បន្ថែម';
+            document.getElementById('memberCancelEditBtn').classList.add('hidden');
+        }
+
+        function removeMember(memId) {
+            openConfirmDialog('លុបសមាជិក', 'តើអ្នកចង់លុបឈ្មោះសមាជិកនេះចេញពីបញ្ជីកម្រងមែនទេ?', () => {
+                appData.members = appData.members.filter(m => m.id !== memId);
+                persistData(false);
+                renderAttendanceTable();
+                showToast('បានលុបឈ្មោះសមាជិករួចរាល់', '🗑️');
+            });
+        }
+
+        function updateAttendanceSummary() {
+            const key = getCurrentAttendanceKey();
+            const dayData = appData.attendanceRecords[key]?.records || {};
+
+            let total = appData.members.length;
+            let totalF = 0;
+            let present = 0;
+            let presentF = 0;
+            let permission = 0;
+            let permissionF = 0;
+            let absent = 0;
+            let absentF = 0;
+
+            appData.members.forEach(mem => {
+                const isFemale = mem.gender === 'ស្រី';
+                if (isFemale) totalF++;
+                const status = dayData[mem.id]?.status || 'present';
+                if (status === 'present') {
+                    present++;
+                    if (isFemale) presentF++;
+                } else if (status === 'permission') {
+                    permission++;
+                    if (isFemale) permissionF++;
+                } else if (status === 'absent') {
+                    absent++;
+                    if (isFemale) absentF++;
+                }
+            });
+
+            document.getElementById('sumTotal').textContent = total;
+            document.getElementById('sumTotalF').textContent = totalF;
+            document.getElementById('sumPresent').textContent = present;
+            document.getElementById('sumPresentF').textContent = presentF;
+            document.getElementById('sumPermission').textContent = permission;
+            document.getElementById('sumPermissionF').textContent = permissionF;
+            document.getElementById('sumAbsent').textContent = absent;
+            document.getElementById('sumAbsentF').textContent = absentF;
+        }
+
+        function saveAttendanceAndNotify() {
+            const key = getCurrentAttendanceKey();
+            appData.attendanceRecords[key].title = document.getElementById('attSessionTitle').value;
+            persistData(true);
+            if (!document.getElementById('minutesModal').classList.contains('hidden')) {
+                syncParticipantsFromAttendance(false);
+            }
+        }
+
+        // Print Attendance Sheet in Official Khmer Administrative Format
+        function printAttendanceSheet() {
+            const key = getCurrentAttendanceKey();
+            const dayData = appData.attendanceRecords[key]?.records || {};
+            const sessionTitle = document.getElementById('attSessionTitle').value || 'បញ្ជីវត្តមាន';
+            const rawDateVal = document.getElementById('attDateSelector').value;
+            const dateStr = formatKhmerDate(rawDateVal);
+            const lunarStr = getKhmerLunarDateString(rawDateVal);
+
+            const rowsHTML = appData.members.map((mem, idx) => {
+                const rec = dayData[mem.id] || { status: 'present', phone: '', note: '', other: '' };
+                const statusText = rec.status === 'present' ? '✓' : (rec.status === 'permission' ? 'ច' : 'អ');
+                const reasonText = rec.status === 'absent' ? (rec.note || '') : '';
+                const phoneVal = rec.phone || mem.phone || '';
+                const otherVal = rec.other || '';
+                const sigCell = rec.sigData ? `<img src="${rec.sigData}" class="h-8 mx-auto object-contain">` : '';
+                return `
+                    <tr>
+                        <td class="border border-black p-1.5 text-center">${idx + 1}</td>
+                        <td class="border border-black p-1.5 font-semibold">${escapeHtml(mem.name)}</td>
+                        <td class="border border-black p-1.5 text-center">${escapeHtml(mem.gender)}</td>
+                        <td class="border border-black p-1.5">${escapeHtml(mem.role)}</td>
+                        <td class="border border-black p-1.5">${escapeHtml(mem.school)}</td>
+                        <td class="border border-black p-1.5 text-center font-bold">${statusText}</td>
+                        <td class="border border-black p-1.5">${escapeHtml(reasonText)}</td>
+                        <td class="border border-black p-1.5 text-center">${escapeHtml(phoneVal)}</td>
+                        <td class="border border-black p-1 text-center">${sigCell}</td>
+                        <td class="border border-black p-1.5">${escapeHtml(otherVal)}</td>
+                    </tr>
+                `;
+            }).join('');
+
+            const chairSigHTML = appData.chair.signature ? `<img src="${appData.chair.signature}" class="h-14 mx-auto object-contain">` : `<div class="h-14"></div>`;
+            const stampHTML = appData.chair.stamp ? `<img src="${appData.chair.stamp}" class="w-20 h-20 object-contain opacity-85 absolute -top-2 left-1/2 -translate-x-1/2 pointer-events-none">` : '';
+            const secSigHTML = appData.secretary.signature ? `<img src="${appData.secretary.signature}" class="h-14 mx-auto object-contain">` : `<div class="h-14"></div>`;
+
+            const printHTML = `
+                <div class="text-center font-moul text-base leading-relaxed">
+                    <div>ព្រះរាជាណាចក្រកម្ពុជា</div>
+                    <div>ជាតិ សាសនា ព្រះមហាក្សត្រ</div>
+                    <div class="text-xs tracking-widest mt-1">***</div>
+                </div>
+
+                <div class="mt-2 font-semibold text-xs leading-relaxed">
+                    <div>ក្រសួងអប់រំ យុវជន និងកីឡា</div>
+                    <div>${escapeHtml(appData.provinceDept || 'មន្ទីរអប់រំ យុវជន និងកីឡាខេត្ត/រាជធានី')}</div>
+                    <div>${escapeHtml(appData.districtAdmin || 'ការិយាល័យអប់រំ យុវជន និងកីឡាក្រុង/ស្រុក/ខណ្ឌ')}</div>
+                    <div class="font-moul text-xs mt-1">កម្រងសំណាប</div>
+                </div>
+
+                <div class="text-center mt-4 mb-4">
+                    <h2 class="font-moul text-base underline">${escapeHtml(sessionTitle)}</h2>
+                    <p class="text-xs font-semibold mt-1">កាលបរិច្ឆេទ៖ ថ្ងៃទី ${escapeHtml(dateStr)}</p>
+                </div>
+
+                <table class="w-full border-collapse border border-black text-xs">
+                    <thead>
+                        <tr class="bg-gray-100">
+                            <th class="border border-black p-1.5 w-10">ល.រ</th>
+                            <th class="border border-black p-1.5 text-left">គោត្តនាម និងនាម</th>
+                            <th class="border border-black p-1.5 w-14">ភេទ</th>
+                            <th class="border border-black p-1.5 text-left">តួនាទី</th>
+                            <th class="border border-black p-1.5 text-left">សាលារៀន</th>
+                            <th class="border border-black p-1.5 w-16">វត្តមាន</th>
+                            <th class="border border-black p-1.5 w-24 text-left">មូលហេតុអវត្តមាន</th>
+                            <th class="border border-black p-1.5 w-24">លេខទូរស័ព្ទ</th>
+                            <th class="border border-black p-1.5 w-20">ហត្ថលេខា</th>
+                            <th class="border border-black p-1.5 w-20 text-left">ផ្សេងៗ</th>
+                        </tr>
+                    </thead>
+                    <tbody>${rowsHTML}</tbody>
+                </table>
+
+                <div class="mt-4 text-xs font-semibold space-y-1">
+                    <div>- សមាជិកសរុប៖ ${document.getElementById('sumTotal').textContent} នាក់ (ស្រី ${document.getElementById('sumTotalF').textContent} នាក់)</div>
+                    <div>- វត្តមាន៖ ${document.getElementById('sumPresent').textContent} នាក់ (ស្រី ${document.getElementById('sumPresentF').textContent} នាក់)</div>
+                    <div>- មានច្បាប់៖ ${document.getElementById('sumPermission').textContent} នាក់ (ស្រី ${document.getElementById('sumPermissionF').textContent} នាក់) | អវត្តមានឥតច្បាប់៖ ${document.getElementById('sumAbsent').textContent} នាក់ (ស្រី ${document.getElementById('sumAbsentF').textContent} នាក់)</div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-8 mt-8 text-center text-xs">
+                    <div class="relative">
+                        <p class="font-semibold">បានឃើញ និងឯកភាព</p>
+                        <p class="font-moul mt-1">ប្រធានកម្រងសំណាប</p>
+                        <div class="relative my-1">
+                            ${stampHTML}
+                            ${chairSigHTML}
+                        </div>
+                        <p class="font-bold">${escapeHtml(appData.chair.name)}</p>
+                    </div>
+                    <div>
+                        <p class="italic leading-relaxed">${escapeHtml(lunarStr)}<br>ត្រូវនឹងថ្ងៃទី ${escapeHtml(dateStr)}</p>
+                        <p class="font-moul mt-1">អ្នកកត់ត្រា</p>
+                        <div class="my-1">
+                            ${secSigHTML}
+                        </div>
+                        <p class="font-bold">${escapeHtml(appData.secretary.name)}</p>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('printArea').innerHTML = printHTML;
+            openModal('printPreviewModal');
+        }
+
+        // =====================================================================
+        // MODAL, FULLSCREEN, CALENDAR & UTILITY HELPERS
+        // =====================================================================
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        function openConfirmDialog(title, message, onConfirm) {
+            document.getElementById('confirmTitle').textContent = title;
+            document.getElementById('confirmMessage').textContent = message;
+            const actionBtn = document.getElementById('confirmActionBtn');
+            const newBtn = actionBtn.cloneNode(true);
+            actionBtn.parentNode.replaceChild(newBtn, actionBtn);
+            newBtn.addEventListener('click', () => {
+                closeModal('confirmModal');
+                if (typeof onConfirm === 'function') onConfirm();
+            });
+            openModal('confirmModal');
+        }
+
+        let toastTimeout = null;
+        function showToast(message, icon = '✅') {
+            const box = document.getElementById('toastBox');
+            document.getElementById('toastMessage').textContent = message;
+            document.getElementById('toastIcon').textContent = icon;
+            box.classList.remove('translate-y-20', 'opacity-0');
+            box.classList.add('translate-y-0', 'opacity-100');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                box.classList.add('translate-y-20', 'opacity-0');
+                box.classList.remove('translate-y-0', 'opacity-100');
+            }, 3200);
+        }
+
+        function escapeHtml(text) {
+            if (text === null || text === undefined) return '';
+            return String(text)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+
+        function toKhmerDigits(str) {
+            const khmerDigits = ['០', '១', '២', '៣', '៤', '៥', '៦', '៧', '៨', '៩'];
+            return String(str).replace(/[0-9]/g, d => khmerDigits[parseInt(d, 10)]);
+        }
+
+        function formatKhmerDate(isoDateStr) {
+            if (!isoDateStr) return '....................';
+            const parts = isoDateStr.split('-');
+            if (parts.length !== 3) return toKhmerDigits(isoDateStr);
+            const khmerMonths = [
+                'មករា', 'កុម្ភៈ', 'មីនា', 'មេសា', 'ឧសភា', 'មិថុនា',
+                'កក្កដា', 'សីហា', 'កញ្ញា', 'តុលា', 'វិច្ឆិកា', 'ធ្នូ'
+            ];
+            const year = toKhmerDigits(parts[0]);
+            const monthName = khmerMonths[parseInt(parts[1], 10) - 1] || parts[1];
+            const day = toKhmerDigits(parseInt(parts[2], 10));
+            return `${day} ខែ${monthName} ឆ្នាំ${year}`;
+        }
+
+        function getKhmerLunarDateString(isoDateStr) {
+            if (!isoDateStr) return '';
+            const d = new Date(isoDateStr + 'T12:00:00');
+            if (isNaN(d.getTime())) return '';
+
+            const weekdays = ['ថ្ងៃអាទិត្យ', 'ថ្ងៃចន្ទ', 'ថ្ងៃអង្គារ', 'ថ្ងៃពុធ', 'ថ្ងៃព្រហស្បតិ៍', 'ថ្ងៃសុក្រ', 'ថ្ងៃសៅរ៍'];
+            const weekdayStr = weekdays[d.getDay()];
+
+            // Approximate Khmer lunar phase calculation from known reference (2026-11-28 = 4 រោច ខែកត្តិក)
+            const refDate = new Date('2026-11-28T12:00:00');
+            const diffDays = Math.round((d - refDate) / (1000 * 60 * 60 * 24));
+            let lunarDayIndex = (18 + diffDays) % 30;
+            if (lunarDayIndex < 0) lunarDayIndex += 30;
+
+            const phaseStr = lunarDayIndex < 15
+                ? `${toKhmerDigits(lunarDayIndex + 1)}កើត`
+                : `${toKhmerDigits(lunarDayIndex - 14)}រោច`;
+
+            const solarMonth = d.getMonth(); // 0-11
+            const lunarMonthsBySolar = [
+                'បុស្ស', 'មាឃ', 'ផល្គុន', 'ចេត្រ', 'ពិសាខ', 'ជេស្ឋ',
+                'អាសាឍ', 'ស្រាពណ៍', 'ភទ្របទ', 'អស្សុជ', 'កត្តិក', 'មិគសិរ'
+            ];
+            const lunarMonth = lunarMonthsBySolar[solarMonth];
+            const year = d.getFullYear();
+            const beYear = year >= 2026 && d.getMonth() >= 4 ? year + 544 : year + 543;
+            const animalYears = ['ជូត', 'ឆ្លូវ', 'ខាល', 'ថោះ', 'រោង', 'ម្សាញ់', 'មមី', 'មមែ', 'វក', 'រកា', 'ច', 'កុរ'];
+            const animalYear = animalYears[(year - 2020 + 120) % 12];
+            const sakNames = ['សំរឹទ្ធិស័ក', 'ឯកស័ក', 'ទោស័ក', 'ត្រីស័ក', 'ចត្វាស័ក', 'បញ្ចស័ក', 'ឆស័ក', 'សប្តស័ក', 'អដ្ឋស័ក', 'នព្វស័ក'];
+            const sakName = sakNames[(beYear) % 10];
+
+            return `${weekdayStr} ${phaseStr} ខែ${lunarMonth} ឆ្នាំ${animalYear} ${sakName} ព.ស.${toKhmerDigits(beYear)}`;
+        }
+
+        function updateFooterCalendar() {
+            const el = document.getElementById('footerKhmerCalendar');
+            if (!el) return;
+            const todayIso = new Date().toISOString().split('T')[0];
+            const lunar = getKhmerLunarDateString(todayIso);
+            const solar = formatKhmerDate(todayIso);
+            el.textContent = `${lunar} ត្រូវនឹងថ្ងៃទី ${solar}`;
+        }
+
+        function enterFullScreen() {
+            const elem = document.documentElement;
+            if (elem.requestFullscreen) {
+                elem.requestFullscreen().catch(() => {});
+            } else if (elem.webkitRequestFullscreen) {
+                elem.webkitRequestFullscreen();
+            }
+        }
+
+        function exitFullScreen() {
+            if (document.fullscreenElement || document.webkitFullscreenElement) {
+                if (document.exitFullscreen) {
+                    document.exitFullscreen().catch(() => {});
+                } else if (document.webkitExitFullscreen) {
+                    document.webkitExitFullscreen();
+                }
+            }
+        }
+
+        // =====================================================================
+        // DIGITAL SIGNATURE PAD FOR ATTENDANCE MEMBERS (មុខងារចុះហត្ថលេខា)
+        // =====================================================================
+        let isDrawingSig = false;
+        let sigCtx = null;
+
+        function openSignaturePad(memId) {
+            const mem = appData.members.find(m => m.id === memId);
+            if (!mem) return;
+            document.getElementById('sigTargetMemberId').value = memId;
+            document.getElementById('sigMemberNameLabel').textContent = `សមាជិក៖ ${mem.name} (${mem.school})`;
+            openModal('signaturePadModal');
+
+            setTimeout(() => {
+                const canvas = document.getElementById('memberSigCanvas');
+                const rect = canvas.getBoundingClientRect();
+                canvas.width = rect.width;
+                canvas.height = rect.height;
+                sigCtx = canvas.getContext('2d');
+                sigCtx.lineWidth = 2.5;
+                sigCtx.lineCap = 'round';
+                sigCtx.strokeStyle = '#0f172a';
+                clearSigCanvas();
+
+                // Load existing signature if present
+                const key = getCurrentAttendanceKey();
+                const existingSig = appData.attendanceRecords[key]?.records[memId]?.sigData;
+                if (existingSig) {
+                    const img = new Image();
+                    img.onload = () => sigCtx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    img.src = existingSig;
+                }
+            }, 50);
+        }
+
+        function clearSigCanvas() {
+            const canvas = document.getElementById('memberSigCanvas');
+            if (sigCtx && canvas) {
+                sigCtx.clearRect(0, 0, canvas.width, canvas.height);
+            }
+        }
+
+        function saveMemberSignature() {
+            const memId = document.getElementById('sigTargetMemberId').value;
+            const canvas = document.getElementById('memberSigCanvas');
+            const key = getCurrentAttendanceKey();
+            if (!appData.attendanceRecords[key].records[memId]) {
+                appData.attendanceRecords[key].records[memId] = { status: 'present', note: '' };
+            }
+            appData.attendanceRecords[key].records[memId].sigData = canvas.toDataURL('image/png');
+            persistData(false);
+            renderAttendanceTable();
+            closeModal('signaturePadModal');
+            showToast('បានរក្សាទុកហត្ថលេខារួចរាល់!', '✍️');
+        }
+
+        function initSignatureCanvasEvents() {
+            const canvas = document.getElementById('memberSigCanvas');
+            if (!canvas) return;
+
+            const getPos = (e) => {
+                const rect = canvas.getBoundingClientRect();
+                const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+                const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+                return { x: clientX - rect.left, y: clientY - rect.top };
+            };
+
+            const startDraw = (e) => {
+                isDrawingSig = true;
+                const pos = getPos(e);
+                sigCtx.beginPath();
+                sigCtx.moveTo(pos.x, pos.y);
+                e.preventDefault();
+            };
+
+            const drawMove = (e) => {
+                if (!isDrawingSig) return;
+                const pos = getPos(e);
+                sigCtx.lineTo(pos.x, pos.y);
+                sigCtx.stroke();
+                e.preventDefault();
+            };
+
+            const endDraw = () => {
+                isDrawingSig = false;
+            };
+
+            canvas.addEventListener('mousedown', startDraw);
+            canvas.addEventListener('mousemove', drawMove);
+            window.addEventListener('mouseup', endDraw);
+
+            canvas.addEventListener('touchstart', startDraw, { passive: false });
+            canvas.addEventListener('touchmove', drawMove, { passive: false });
+            canvas.addEventListener('touchend', endDraw);
+        }
+
+        // Initialize App on Load
+        window.addEventListener('DOMContentLoaded', () => {
+            loadAppData();
+            updateFooterCalendar();
+            initSignatureCanvasEvents();
+        });
+    </script>
+</body>
+</html>
